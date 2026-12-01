@@ -7,6 +7,12 @@ export const portfolioCategories = [
   "Edukasi & Pendampingan",
 ];
 
+export const CROP_RATIOS = [
+  { id: "4:3", label: "4:3 Standar", className: "aspect-[4/3]" },
+  { id: "1:1", label: "1:1 Kotak", className: "aspect-square" },
+  { id: "16:10", label: "16:10 Lebar", className: "aspect-[16/10]" },
+];
+
 export const statusStyles = {
   "Proyek Nyata": {
     bg: "#66CC69",
@@ -25,9 +31,9 @@ export const statusStyles = {
       "Rancangan konsep visual dan komunikasi pemasaran produk (bukan dokumentasi proyek klien live).",
   },
   Simulasi: {
-    bg: "#4486C1",
+    bg: "#245B8F",
     text: "#FFFFFF",
-    border: "#4486C1",
+    border: "#245B8F",
     tag: "SIMULASI KAPABILITAS",
     description:
       "Simulasi artefak kerja digital dan modul edukasi untuk mendemonstrasikan standar deliverable.",
@@ -77,10 +83,79 @@ export const portfolioProjects = [
         detail: "Margin sekitar 25% dari total penjualan produk/paket",
       },
     ],
+    photoMeta: {
+      "01-open-po-sandwich.jpg": {
+        caption: "Poster Open Pre-Order Sandwich Fresh Bite (UNNES)",
+        alt: "Poster Open Pre-Order Sandwich Fresh Bite daerah UNNES dan sekitarnya",
+        cropPosition: "object-center",
+      },
+      "02-daftar-harga-satuan-bundle.jpg": {
+        caption: "Daftar Harga Satuan & Bundle Fresh Bite",
+        alt: "Poster daftar harga satuan dan paket bundle Fresh Bite",
+        cropPosition: "object-center",
+      },
+      "03-promo-order-sandwich.jpg": {
+        caption: "Konten Promo Order Our Sandwich (Real Pict)",
+        alt: "Poster promosi foto asli produk sandwich Fresh Bite",
+        cropPosition: "object-center",
+      },
+      "04-dokumentasi-produk-kemasan.jpg": {
+        caption: "Dokumentasi Produk Sandwich & Minuman Berlabel Fresh Bite",
+        alt: "Kolase foto produk sandwich dan minuman botol berlabel Fresh Bite",
+        cropPosition: "object-center",
+      },
+      "05-testimoni-pembeli-transaksi.jpg": {
+        caption: "Dokumentasi Pembeli & Bukti Transaksi Fresh Bite",
+        alt: "Kolase foto pelanggan dan bukti transaksi pembelian Fresh Bite",
+        cropPosition: "object-center",
+      },
+    },
+    placeholderPhotos: [
+      {
+        id: "fb-slot-1",
+        filename: "01-logo-identitas.jpg",
+        alt: "Slot foto Logo dan Identitas Visual Fresh Bite",
+        caption: "Logo & Identitas Visual Fresh Bite",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/fresh-bite/",
+      },
+      {
+        id: "fb-slot-2",
+        filename: "02-kemasan-label.jpg",
+        alt: "Slot foto Desain Kemasan dan Label Fresh Bite",
+        caption: "Desain Kemasan & Label Produk",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/fresh-bite/",
+      },
+      {
+        id: "fb-slot-3",
+        filename: "03-konten-sosmed.jpg",
+        alt: "Slot foto Materi Konten Media Sosial Fresh Bite",
+        caption: "Materi Konten Media Sosial",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/fresh-bite/",
+      },
+      {
+        id: "fb-slot-4",
+        filename: "04-aktivasi-wisuda-unnes.jpg",
+        alt: "Slot foto Dokumentasi Event Wisuda UNNES Fresh Bite",
+        caption: "Aktivasi Promo Event Wisuda UNNES",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/fresh-bite/",
+      },
+      {
+        id: "fb-slot-5",
+        filename: "05-produk-paket-siap-jual.jpg",
+        alt: "Slot foto Paket Produk Fresh Bite Siap Jual",
+        caption: "Dokumentasi Paket Produk Siap Jual",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/fresh-bite/",
+      },
+    ],
     galleryPanels: [
       {
         id: "fb-logo",
-        badge: "Proyek Nyata — Preview Komponen",
+        badge: "Proyek Nyata: Preview Komponen",
         title: "Logo & Identitas Visual Fresh Bite",
         subtitle: "Sistem warna segar, tipografi mudah dibaca pada jarak dekat maupun media sosial.",
         accent: "#66CC69",
@@ -88,7 +163,7 @@ export const portfolioProjects = [
       },
       {
         id: "fb-packaging",
-        badge: "Proyek Nyata — Preview Komponen",
+        badge: "Proyek Nyata: Preview Komponen",
         title: "Desain Kemasan & Label Produk",
         subtitle: "Label kemasan informatif yang menonjolkan nama produk dan daya tarik paket.",
         accent: "#E5E56E",
@@ -96,7 +171,7 @@ export const portfolioProjects = [
       },
       {
         id: "fb-content",
-        badge: "Proyek Nyata — Preview Komponen",
+        badge: "Proyek Nyata: Preview Komponen",
         title: "Materi Konten Media Sosial",
         subtitle: "Pola konten terstruktur untuk membangun minat sebelum hari event.",
         accent: "#D30B40",
@@ -104,20 +179,88 @@ export const portfolioProjects = [
       },
       {
         id: "fb-event",
-        badge: "Proyek Nyata — Preview Komponen",
+        badge: "Proyek Nyata: Preview Komponen",
         title: "Desain Promo Event Wisuda UNNES",
         subtitle: "Materi promosi tematik yang mendukung capaian 87 paket dan 100% habis terjual.",
-        accent: "#4486C1",
+        accent: "#245B8F",
         highlights: ["Banner booth event", "Flyer paket wisuda", "Panggilan beli cepat"],
       },
     ],
     beforeAfter: {
-      hasPhotos: false,
-      note: "Dokumentasi foto asli sebelum dan sesudah belum dilampirkan di dalam direktori aset project saat ini. Panel perbandingan di bawah disiapkan terstruktur tanpa menggunakan foto simulasi palsu.",
+      hasPhotos: true,
+      note: "Sebanyak 5 materi visual promosi dan dokumentasi produk serta transaksi pelanggan Fresh Bite telah terpasang di galeri ini.",
       beforeSummary:
         "Kemasan polos tanpa label identitas yang seragam dan promosi belum terhubung ke momentum event wisuda secara visual.",
       afterSummary:
-        "Hadir dengan identitas logo, label kemasan siap cetak, materi konten bulanan, serta promo tematik event wisuda UNNES — terjual 87 produk/paket (100% habis terjual, omzet Rp767.000, margin ~25%).",
+        "Hadir dengan identitas logo, label kemasan siap cetak, materi konten bulanan, serta promo tematik event wisuda UNNES: terjual 87 produk/paket (100% habis terjual, omzet Rp767.000, margin ~25%).",
+    },
+  },
+  {
+    id: "damar-catering",
+    title: "Damar Catering",
+    subtitle: "Desain Materi Promosi & Visual Menu Kuliner",
+    status: "Proyek Nyata",
+    categories: ["Konten & Media Sosial", "Branding & Visual"],
+    clientType: "UMKM Kuliner & Katering",
+    periodLabel: "Desember 2024",
+    summary:
+      "Produksi 4 poster promosi media sosial untuk Damar Catering yang menampilkan dua menu unggulan, Ayam Suwir Sambal Balado dan Ayam Suwir Salted Egg, masing-masing dalam dua eksplorasi tata letak.",
+    challenge:
+      "Menu katering perlu tampil menggugah selera di feed Instagram dengan informasi harga (15k/pc), varian rasa, dan jadwal ketersediaan (12-15 Desember) yang langsung terbaca dalam sekali lihat.",
+    solution:
+      "Menyusun dua arah visual bernuansa hangat (merah untuk varian pedas sambal balado dan oranye untuk varian gurih salted egg) lengkap dengan lencana harga kontras tinggi, foto hidangan utama, dan elemen dekoratif kuliner.",
+    servicesUsed: [
+      "Desain Promo & Event",
+      "Paket Konten Bulanan",
+      "Logo & Identitas Visual",
+    ],
+    metrics: [
+      {
+        value: "4 Poster",
+        label: "Materi Promosi Menu",
+        detail: "Empat desain feed Instagram siap publikasi untuk dua menu utama",
+      },
+      {
+        value: "2 Varian",
+        label: "Menu Unggulan",
+        detail: "Ayam Suwir Sambal Balado dan Ayam Suwir Salted Egg",
+      },
+      {
+        value: "2 Layout",
+        label: "Eksplorasi Komposisi",
+        detail: "Dua variasi tata letak berbeda untuk setiap varian menu",
+      },
+    ],
+    photoMeta: {
+      "01-menu-pedas-sambal-balado-v1.jpg": {
+        caption: "Poster Menu Pedas Spesial: Ayam Suwir Sambal Balado (Layout 1)",
+        alt: "Poster promosi Damar Catering Menu Pedas Spesial Ayam Suwir Sambal Balado variasi 1",
+        cropPosition: "object-center",
+      },
+      "02-menu-pedas-sambal-balado-v2.jpg": {
+        caption: "Poster Menu Pedas Spesial: Ayam Suwir Sambal Balado (Layout 2)",
+        alt: "Poster promosi Damar Catering Menu Pedas Spesial Ayam Suwir Sambal Balado variasi 2",
+        cropPosition: "object-center",
+      },
+      "03-menu-spesial-salted-egg-v1.jpg": {
+        caption: "Poster Menu Spesial: Ayam Suwir Salted Egg (Layout 1)",
+        alt: "Poster promosi Damar Catering Menu Spesial Ayam Suwir Salted Egg variasi 1",
+        cropPosition: "object-center",
+      },
+      "04-menu-spesial-gurih-salted-egg-v2.jpg": {
+        caption: "Poster Menu Spesial Gurih: Ayam Suwir Salted Egg (Layout 2)",
+        alt: "Poster promosi Damar Catering Menu Spesial Gurih Ayam Suwir Salted Egg variasi 2",
+        cropPosition: "object-center",
+      },
+    },
+    placeholderPhotos: [],
+    beforeAfter: {
+      hasPhotos: true,
+      note: "Galeri menampilkan 4 variasi akhir poster promosi menu Damar Catering untuk dua tema hidangan.",
+      beforeSummary:
+        "Foto hidangan tanpa bingkai identitas katering, hierarki tipografi promo, maupun penanda jadwal ketersediaan.",
+      afterSummary:
+        "Tersedia 4 materi poster terkurasi dengan identitas Damar Catering, harga Rp15.000/pc yang menonjol, serta jadwal promo 12-15 Desember 2024.",
     },
   },
   {
@@ -133,7 +276,7 @@ export const portfolioProjects = [
     challenge:
       "Pelaku UMKM sering merasa aplikasi pembukuan dan stok terlalu rumit dan teknis. Dibutuhkan narasi visual promosi lima frame yang hangat, runtut, dan langsung menjawab keresahan harian pemilik usaha.",
     solution:
-      "Merancang seri 5 frame materi promosi media sosial yang saling menyambung—mulai dari pemetaan masalah pencatatan manual hingga ajakan mencoba antarmuka aplikasi Kalola yang ringkas dan ramah pengguna.",
+      "Merancang seri 5 frame materi promosi media sosial yang saling menyambung: mulai dari pemetaan masalah pencatatan manual hingga ajakan mencoba antarmuka aplikasi Kalola yang ringkas dan ramah pengguna.",
     servicesUsed: [
       "Paket Konten Bulanan",
       "Desain Promo & Event",
@@ -153,7 +296,61 @@ export const portfolioProjects = [
       {
         value: "Konsep",
         label: "Status Eksplorasi",
-        detail: "Karya konsep internal — bukan proyek klien komersial aktif",
+        detail: "Karya konsep internal (bukan proyek klien komersial aktif)",
+      },
+    ],
+    photoMeta: {
+      "01-mockup-katalog-kalola.png": {
+        caption: "Mockup Mobile Kalola: Katalog Produk & Status Stok",
+        alt: "Tampilan mockup layar mobile aplikasi Kalola untuk katalog produk UMKM",
+        cropPosition: "object-top",
+      },
+      "02-fitur-unggulan-kalola.png": {
+        caption: "Fitur Unggulan Kalola: Kasir Digital, Stok, Laporan & QRIS",
+        alt: "Slide ringkasan empat fitur unggulan aplikasi Kalola",
+        cropPosition: "object-top",
+      },
+    },
+    placeholderPhotos: [
+      {
+        id: "kalola-slot-1",
+        filename: "01-frame-problem-hook.jpg",
+        alt: "Slot foto Konsep Kalola Frame 01 Problem Hook",
+        caption: "Frame 01: Problem Hook Pembukuan UMKM",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/kalola/",
+      },
+      {
+        id: "kalola-slot-2",
+        filename: "02-frame-product-intro.jpg",
+        alt: "Slot foto Konsep Kalola Frame 02 Product Intro",
+        caption: "Frame 02: Perkenalan Asisten Usaha Kalola",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/kalola/",
+      },
+      {
+        id: "kalola-slot-3",
+        filename: "03-frame-core-ui.jpg",
+        alt: "Slot foto Konsep Kalola Frame 03 Core UI",
+        caption: "Frame 03: Pantau Stok & Transaksi",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/kalola/",
+      },
+      {
+        id: "kalola-slot-4",
+        filename: "04-frame-arus-kas.jpg",
+        alt: "Slot foto Konsep Kalola Frame 04 Arus Kas",
+        caption: "Frame 04: Ringkasan Arus Kas & Margin",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/kalola/",
+      },
+      {
+        id: "kalola-slot-5",
+        filename: "05-frame-cta-mockup.jpg",
+        alt: "Slot foto Konsep Kalola Frame 05 CTA dan Mockup",
+        caption: "Frame 05: Ajakan & Mockup Antarmuka",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/kalola/",
       },
     ],
     frames: [
@@ -168,7 +365,7 @@ export const portfolioProjects = [
       {
         frame: "Frame 02",
         role: "Product Intro",
-        headline: "Kenalan dengan Kalola — Asisten Usaha UMKM",
+        headline: "Kenalan dengan Kalola, Asisten Usaha UMKM",
         caption:
           "Konsep aplikasi manajemen usaha yang dirancang dengan bahasa sederhana untuk usaha rumahan hingga toko berkembang.",
         accent: "#E5E56E",
@@ -179,7 +376,7 @@ export const portfolioProjects = [
         headline: "Pantau Stok & Catat Transaksi dalam Satu Layar",
         caption:
           "Antarmuka ringkas memudahkan pemilik usaha mencatat penjualan harian tanpa langkah yang berbelit.",
-        accent: "#4486C1",
+        accent: "#245B8F",
       },
       {
         frame: "Frame 04",
@@ -199,7 +396,7 @@ export const portfolioProjects = [
       },
     ],
     appMockupPreview: {
-      badge: "Konsep — Mockup Antarmuka",
+      badge: "Konsep: Mockup Antarmuka",
       appName: "Kalola UMKM Manager",
       modules: [
         { label: "Penjualan Hari Ini", value: "Ringkasan Harian" },
@@ -208,8 +405,8 @@ export const portfolioProjects = [
       ],
     },
     beforeAfter: {
-      hasPhotos: false,
-      note: "Proyek ini berstatus Konsep. Tidak ada dokumentasi sebelum-sesudah klien nyata karena konten dibuat sebagai eksplorasi konsep komunikasi visual dan mockup antarmuka.",
+      hasPhotos: true,
+      note: "Proyek berstatus Konsep ini kini menampilkan 2 layar konsep UI mobile Kalola (katalog produk dan fitur unggulan) di galeri.",
       beforeSummary:
         "Konsep awal berupa ide fitur manajemen usaha tanpa alur visual promosi yang terstruktur.",
       afterSummary:
@@ -229,9 +426,9 @@ export const portfolioProjects = [
     clientType: "Simulasi Standar Deliverable Perusahaan",
     periodLabel: "Katalog Simulasi Layanan Digital",
     summary:
-      "Kumpulan simulasi visual untuk memperlihatkan bentuk nyata luaran layanan digital dan edukasi PT Ruang Gemilang Kreatif—mulai dari prototype Figma hingga desain landing page dan modul workshop.",
+      "Kumpulan simulasi visual untuk memperlihatkan bentuk nyata luaran layanan digital dan edukasi PT Ruang Gemilang Kreatif: mulai dari prototype Figma hingga desain landing page dan modul workshop.",
     challenge:
-      "Calon klien UMKM sering membutuhkan gambaran konkret mengenai wujud deliverable digital sebelum memilih paket—seperti bagaimana bentuk laporan audit usability, slide workshop, atau tampilan toko marketplace.",
+      "Calon klien UMKM sering membutuhkan gambaran konkret mengenai wujud deliverable digital sebelum memilih paket, seperti bentuk laporan audit usability, slide workshop, atau tampilan toko marketplace.",
     solution:
       "Menyusun 7 preview simulasi terkurasi yang merepresentasikan struktur dan kualitas standar pekerjaan digital serta edukasi perusahaan, dengan pelabelan Simulasi yang tegas dan transparan.",
     servicesUsed: [
@@ -255,7 +452,58 @@ export const portfolioProjects = [
       {
         value: "Simulasi",
         label: "Status Transparan",
-        detail: "Bukan proyek klien nyata — murni simulasi kapabilitas deliverable",
+        detail: "Bukan proyek klien nyata, murni simulasi kapabilitas deliverable",
+      },
+    ],
+    photoMeta: {},
+    placeholderPhotos: [
+      {
+        id: "sim-slot-1",
+        filename: "01-prototype-katalog.jpg",
+        alt: "Slot foto Simulasi Prototype Figma UI/UX Katalog",
+        caption: "Simulasi 01: Prototype Figma UI/UX Katalog",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/layanan-digital-edukasi/",
+      },
+      {
+        id: "sim-slot-2",
+        filename: "02-alur-pemesanan.jpg",
+        alt: "Slot foto Simulasi Desain Alur Pemesanan",
+        caption: "Simulasi 02: Prototype Alur Pemesanan",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/layanan-digital-edukasi/",
+      },
+      {
+        id: "sim-slot-3",
+        filename: "03-banner-marketplace.jpg",
+        alt: "Slot foto Simulasi Mockup Banner Marketplace",
+        caption: "Simulasi 03: Mockup Banner Marketplace",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/layanan-digital-edukasi/",
+      },
+      {
+        id: "sim-slot-4",
+        filename: "04-listing-toko.jpg",
+        alt: "Slot foto Simulasi Mockup Listing Toko Online",
+        caption: "Simulasi 04: Mockup Listing Toko Online",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/layanan-digital-edukasi/",
+      },
+      {
+        id: "sim-slot-5",
+        filename: "05-audit-usability.jpg",
+        alt: "Slot foto Simulasi Cuplikan Laporan Audit Usability",
+        caption: "Simulasi 05: Laporan Audit Usability",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/layanan-digital-edukasi/",
+      },
+      {
+        id: "sim-slot-6",
+        filename: "06-modul-workshop.jpg",
+        alt: "Slot foto Simulasi Slide Modul Workshop Literasi Digital",
+        caption: "Simulasi 06: Slide Modul Workshop",
+        cropPosition: "object-center",
+        expectedPath: "public/portfolio/layanan-digital-edukasi/",
       },
     ],
     simulationItems: [
@@ -264,7 +512,7 @@ export const portfolioProjects = [
         number: "01",
         title: "Prototype Figma UI/UX Katalog",
         service: "Desain UI/UX App/Web",
-        accent: "#4486C1",
+        accent: "#245B8F",
         summary:
           "Simulasi tampilan katalog produk mobile & web dengan filter kategori, kartu produk bersih, dan hierarki harga yang jelas.",
         elements: ["Navigasi kategori produk", "Kartu varian & harga", "Tombol aksi keranjang / pesan"],
@@ -274,7 +522,7 @@ export const portfolioProjects = [
         number: "02",
         title: "Prototype Desain Alur Pemesanan",
         service: "Desain UI/UX App/Web",
-        accent: "#4486C1",
+        accent: "#245B8F",
         summary:
           "Simulasi wireframe interaktif alur pemilihan produk hingga rancangan form pemesanan pada produk digital klien.",
         elements: ["Langkah 1: Pilih Produk", "Langkah 2: Rincian Pesanan", "Langkah 3: Konfirmasi Ringkas"],
@@ -304,7 +552,7 @@ export const portfolioProjects = [
         number: "05",
         title: "Cuplikan Laporan Audit Usability",
         service: "Audit Usability",
-        accent: "#4486C1",
+        accent: "#245B8F",
         summary:
           "Simulasi halaman laporan evaluasi UX yang memetakan tingkat temuan masalah, dampak ke pengguna, dan rekomendasi perbaikan.",
         elements: ["Skor kejelasan navigasi", "Temuan hambatan alur beli", "Prioritas perbaikan UX"],
@@ -332,7 +580,7 @@ export const portfolioProjects = [
     ],
     beforeAfter: {
       hasPhotos: false,
-      note: "Seluruh item dalam proyek ini berstatus Simulasi. Dokumentasi ini disiapkan untuk memperlihatkan struktur deliverable layanan digital dan edukasi, bukan proyek klien live.",
+      note: "Seluruh item dalam proyek ini berstatus Simulasi. Tambahkan tangkapan layar simulasi ke public/portfolio/layanan-digital-edukasi/ untuk menampilkan visual secara langsung.",
       beforeSummary:
         "Gambaran kebutuhan digital UMKM yang sering masih berupa deskripsi umum tanpa referensi bentuk hasil.",
       afterSummary:

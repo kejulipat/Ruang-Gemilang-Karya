@@ -242,7 +242,7 @@ export default function RulerScrollbar({
       onPointerUp={handlePointerEnd}
       onPointerCancel={handlePointerEnd}
       style={{ opacity: 0, transform: "translateX(8px)" }}
-      className={`fixed top-0 right-0 z-50 hidden md:block h-dvh w-14 bg-transparent border-r border-white/15 cursor-ns-resize select-none touch-none transition-[opacity,transform] duration-300 ease-out ${className}`}
+      className={`fixed top-0 right-0 z-50 hidden md:block h-dvh w-14 bg-transparent cursor-ns-resize select-none touch-none transition-[opacity,transform] duration-300 ease-out ${className}`}
     >
       {/* Inner Track with 10px vertical padding so 0 and 100 labels are never clipped */}
       <div
@@ -254,7 +254,7 @@ export default function RulerScrollbar({
           <div
             ref={viewportBoxRef}
             aria-hidden="true"
-            className="pointer-events-none absolute left-0 right-0 bg-white/8 border-y border-white/25"
+            className="pointer-events-none absolute left-0 right-0 bg-white/14"
             style={{ top: "0%", height: "15%" }}
           />
 

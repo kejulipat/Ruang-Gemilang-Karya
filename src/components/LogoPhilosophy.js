@@ -3,7 +3,7 @@ import { BrandLogo, HouseFlowerWatermark } from "./BrandPattern";
 
 export default function LogoPhilosophy() {
   return (
-    <div className="relative overflow-hidden rounded-3xl bg-[#E5E56E] p-6 text-[#231F20] shadow-xl sm:p-10 lg:p-12">
+    <div className="relative overflow-hidden bg-[#E5E56E] p-6 text-[#231F20] sm:p-10 lg:p-12">
       <HouseFlowerWatermark
         className="pointer-events-none absolute -bottom-16 -right-16 h-80 w-80 text-[#D30B40]"
         opacity={0.08}
@@ -12,7 +12,7 @@ export default function LogoPhilosophy() {
       <div className="relative grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
         {/* Left: Large Original Logo Showcase (#D30B40 on #E5E56E primary pairing) */}
         <div className="lg:col-span-5">
-          <div className="inline-flex items-center gap-2 rounded-full bg-[#231F20] px-3.5 py-1 text-xs font-bold uppercase tracking-[0.16em] text-[#E5E56E]">
+          <div className="inline-flex items-center bg-[#231F20] px-3.5 py-1 text-xs font-bold uppercase tracking-[0.16em] text-[#E5E56E]">
             <span>Filosofi Logo</span>
           </div>
 
@@ -23,14 +23,14 @@ export default function LogoPhilosophy() {
             {companyProfile.subTagline}
           </p>
 
-          <div className="mt-6 flex flex-col gap-5 rounded-2xl border-2 border-[#231F20]/15 bg-white/45 p-6 backdrop-blur-xs">
-            <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="mt-6 flex flex-col gap-5 bg-white/60 p-6">
+            <div className="flex flex-wrap items-center justify-between gap-6">
               <BrandLogo
                 variant="magenta"
                 type="mark"
                 imageClassName="h-24 w-24 sm:h-28 sm:w-28"
               />
-              <div className="border-l-2 border-[#D30B40]/30 pl-4">
+              <div>
                 <BrandLogo
                   variant="magenta"
                   type="full"
@@ -41,7 +41,7 @@ export default function LogoPhilosophy() {
                 </p>
               </div>
             </div>
-            <p className="text-xs leading-relaxed text-[#231F20]/75">
+            <p className="text-xs leading-relaxed text-[#231F20]/80">
               Lambang simetris delapan arah mempertahankan bentuk asli karya
               grafis perusahaan dengan kombinasi warna identitas utama Merah
               Magenta di atas Kuning Kehijauan.
@@ -54,14 +54,15 @@ export default function LogoPhilosophy() {
           {companyProfile.logoPhilosophy.map((item) => (
             <article
               key={item.id}
-              className="flex flex-col justify-between rounded-2xl border border-[#231F20]/12 bg-white p-5 shadow-sm transition-transform duration-200 hover:-translate-y-0.5"
+              className="flex flex-col justify-between bg-white p-5 transition-transform duration-200 hover:-translate-y-0.5"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <span
-                    className="font-display inline-flex h-8 w-8 items-center justify-center rounded-lg text-sm font-black"
+                    className="font-display inline-flex h-8 w-8 items-center justify-center text-sm font-black"
                     style={{
-                      backgroundColor: item.accent,
+                      backgroundColor:
+                        item.accent === "#4486C1" ? "#245B8F" : item.accent,
                       color: item.accent === "#66CC69" ? "#231F20" : "#FFFFFF",
                     }}
                   >

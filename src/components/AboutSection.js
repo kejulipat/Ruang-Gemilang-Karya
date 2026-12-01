@@ -13,7 +13,7 @@ export default function AboutSection() {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Gambaran Umum & Target Pasar UMKM */}
           <div className="lg:col-span-6">
-            <span className="inline-flex items-center gap-2 rounded-full bg-[#231F20] px-3.5 py-1 text-xs font-bold uppercase tracking-[0.16em] text-[#E5E56E]">
+            <span className="inline-flex items-center bg-[#231F20] px-3.5 py-1 text-xs font-bold uppercase tracking-[0.16em] text-[#E5E56E]">
               Tentang Kami
             </span>
 
@@ -30,26 +30,26 @@ export default function AboutSection() {
 
             {/* 4 Target Markets */}
             <div className="mt-8">
-              <h3 className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#231F20]/70">
+              <h3 className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#231F20]/75">
                 Fokus Segmen UMKM yang Kami Dampingi
               </h3>
               <div className="mt-3.5 grid grid-cols-1 gap-3.5 sm:grid-cols-2">
                 {companyProfile.targetMarkets.map((market) => (
                   <div
                     key={market.id}
-                    className="rounded-2xl border border-[#231F20]/10 bg-white p-4 shadow-xs"
+                    className="bg-white p-4"
                   >
                     <div className="flex items-center gap-2.5">
                       <span
                         aria-hidden="true"
-                        className="h-3 w-3 shrink-0 rounded-sm"
+                        className="h-3 w-3 shrink-0"
                         style={{ backgroundColor: market.accent }}
                       />
                       <h4 className="text-sm font-extrabold text-[#231F20]">
                         {market.title}
                       </h4>
                     </div>
-                    <p className="mt-2 text-xs leading-relaxed text-[#231F20]/75">
+                    <p className="mt-2 text-xs leading-relaxed text-[#231F20]/80">
                       {market.description}
                     </p>
                   </div>
@@ -61,9 +61,9 @@ export default function AboutSection() {
           {/* Right Column: Visi & 5 Misi Perusahaan */}
           <div className="flex flex-col gap-6 lg:col-span-6">
             {/* Visi Block */}
-            <div className="relative overflow-hidden rounded-3xl bg-[#231F20] p-6 text-white shadow-lg sm:p-8">
+            <div className="relative overflow-hidden bg-[#231F20] p-6 text-white sm:p-8">
               <div className="flex items-center justify-between gap-2">
-                <span className="inline-block rounded-full bg-[#D30B40] px-3.5 py-1 text-xs font-extrabold uppercase tracking-widest text-white">
+                <span className="inline-block bg-[#D30B40] px-3.5 py-1 text-xs font-extrabold uppercase tracking-widest text-white">
                   Visi Perusahaan
                 </span>
                 <span className="text-[11px] font-semibold text-white/75">
@@ -75,18 +75,18 @@ export default function AboutSection() {
                 &ldquo;{companyProfile.vision.text}&rdquo;
               </blockquote>
 
-              <p className="mt-4 border-t border-white/12 pt-3 text-[11px] text-white/75">
+              <p className="mt-4 pt-2 text-[11px] text-white/75">
                 {companyProfile.vision.note}
               </p>
             </div>
 
             {/* 5 Poin Misi Block */}
-            <div className="rounded-3xl border border-[#231F20]/12 bg-white p-6 shadow-sm sm:p-8">
+            <div className="bg-white p-6 sm:p-8">
               <div className="flex items-center justify-between gap-2">
                 <h3 className="font-display text-2xl font-black uppercase text-[#231F20]">
                   5 Misi Perusahaan
                 </h3>
-                <span className="rounded-full bg-[#66CC69]/25 px-3 py-1 text-xs font-bold text-[#231F20]">
+                <span className="bg-[#66CC69]/25 px-3 py-1 text-xs font-bold text-[#231F20]">
                   5 Langkah Utama
                 </span>
               </div>
@@ -95,9 +95,9 @@ export default function AboutSection() {
                 {companyProfile.missions.map((mission) => (
                   <li
                     key={mission.number}
-                    className="flex items-start gap-3.5 rounded-2xl bg-[#F7F7F0] p-3.5"
+                    className="flex items-start gap-3.5 bg-[#F7F7F0] p-3.5"
                   >
-                    <span className="font-display flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#231F20] text-sm font-black text-[#E5E56E]">
+                    <span className="font-display flex h-8 w-8 shrink-0 items-center justify-center bg-[#231F20] text-sm font-black text-[#E5E56E]">
                       {mission.number}
                     </span>
                     <div>

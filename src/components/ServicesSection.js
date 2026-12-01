@@ -27,7 +27,7 @@ export default function ServicesSection() {
         {/* Section Header */}
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <span className="inline-flex items-center gap-2 rounded-full bg-[#E5E56E] px-3.5 py-1 text-xs font-extrabold uppercase tracking-[0.16em] text-[#231F20]">
+            <span className="inline-flex items-center bg-[#E5E56E] px-3.5 py-1 text-xs font-extrabold uppercase tracking-[0.16em] text-[#231F20]">
               Katalog Layanan
             </span>
             <h2 className="font-display mt-4 text-4xl font-black uppercase leading-[0.98] text-[#231F20] sm:text-5xl">
@@ -41,7 +41,7 @@ export default function ServicesSection() {
             </p>
           </div>
 
-          <div className="rounded-2xl border border-[#231F20]/10 bg-[#F7F7F0] px-5 py-3.5 text-sm font-semibold text-[#231F20]">
+          <div className="bg-[#F7F7F0] px-5 py-3.5 text-sm font-semibold text-[#231F20]">
             Menampilkan{" "}
             <span className="font-display text-xl font-black text-[#D30B40]">
               {filteredServices.length}
@@ -59,6 +59,8 @@ export default function ServicesSection() {
           {serviceCategories.map((category) => {
             const isActive = selectedCategory === category.id;
             const count = serviceCategoryCounts[category.id] || 0;
+            const activeBg =
+              category.accent === "#4486C1" ? "#245B8F" : category.accent;
 
             return (
               <button
@@ -66,15 +68,15 @@ export default function ServicesSection() {
                 type="button"
                 aria-pressed={isActive}
                 onClick={() => setSelectedCategory(category.id)}
-                className={`inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-xs font-bold transition-[background-color,color,border-color,box-shadow,transform] duration-200 sm:text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#231F20] ${
+                className={`inline-flex min-h-11 items-center gap-2 px-4 py-2.5 text-xs font-bold transition-[background-color,color,transform] duration-200 sm:text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#231F20] ${
                   isActive
-                    ? "shadow-md -translate-y-0.5"
-                    : "border border-[#231F20]/15 bg-[#F7F7F0] text-[#231F20] hover:border-[#231F20]/40 hover:bg-white"
+                    ? "-translate-y-0.5"
+                    : "bg-[#F7F7F0] text-[#231F20] hover:bg-[#E5E56E]"
                 }`}
                 style={
                   isActive
                     ? {
-                        backgroundColor: category.accent,
+                        backgroundColor: activeBg,
                         color: category.textOnAccent,
                       }
                     : undefined
@@ -82,7 +84,7 @@ export default function ServicesSection() {
               >
                 <span>{category.label}</span>
                 <span
-                  className={`inline-flex h-5 min-w-5 items-center justify-center rounded-full px-1.5 text-[11px] font-extrabold ${
+                  className={`inline-flex h-5 min-w-5 items-center justify-center px-1.5 text-[11px] font-extrabold ${
                     isActive
                       ? "bg-black/15 text-current"
                       : "bg-[#231F20]/10 text-[#231F20]"

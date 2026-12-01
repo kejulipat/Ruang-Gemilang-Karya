@@ -81,3 +81,36 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+.horizontal-scroll-track {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(35, 31, 32, 0.35) rgba(35, 31, 32, 0.08);
+}
+
+.horizontal-scroll-track::-webkit-scrollbar {
+  height: 8px;
+}
+
+.horizontal-scroll-track::-webkit-scrollbar-track {
+  background: rgba(35, 31, 32, 0.08);
+  border-radius: 0;
+}
+
+.horizontal-scroll-track::-webkit-scrollbar-thumb {
+  background: rgba(35, 31, 32, 0.35);
+  border-radius: 0;
+}
+
+.horizontal-scroll-track::-webkit-scrollbar-thumb:hover {
+  background: #D30B40;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

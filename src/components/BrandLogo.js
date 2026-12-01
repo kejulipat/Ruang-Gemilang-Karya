@@ -32,7 +32,7 @@ export function BrandLogo({
     <span className="inline-flex items-center gap-3">
       <Image
         src={src}
-        alt="Logo Ruang Kreatif UMKM — PT Ruang Gemilang Kreatif"
+        alt="Logo Ruang Kreatif UMKM: PT Ruang Gemilang Kreatif"
         width={assetGroup.width}
         height={assetGroup.height}
         sizes={type === "mark" ? "104px" : "(max-width: 640px) 160px, 248px"}
@@ -42,13 +42,13 @@ export function BrandLogo({
         className={`shrink-0 object-contain ${imageClassName}`}
       />
       {showLegalName && (
-        <span className="hidden sm:flex flex-col border-l border-current/20 pl-3 leading-tight">
-          <span
-            className={`text-[11px] font-bold uppercase tracking-[0.14em] ${legalNameClassName}`}
-          >
+        <span
+          className={`hidden sm:flex flex-col leading-tight ${legalNameClassName}`}
+        >
+          <span className="text-[11px] font-bold uppercase tracking-[0.14em]">
             PT Ruang Gemilang Kreatif
           </span>
-          <span className="text-[11px] font-medium opacity-75">
+          <span className="text-[11px] font-medium opacity-80">
             Bersinar Bersama
           </span>
         </span>
