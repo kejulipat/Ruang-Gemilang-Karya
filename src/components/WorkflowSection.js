@@ -94,52 +94,67 @@ export default function WorkflowSection() {
 
         {/* Desktop Interactive Grid Steps (lg+) */}
         <div className="mt-12 hidden lg:block">
-          <div className="grid grid-cols-7 gap-3">
-            {workflowStages.map((stage, index) => {
-              const isSelected = index === activeIndex;
-              const isPassed = index <= activeIndex;
+          <div className="relative">
+            {/* Sharp connecting progress bar behind stage nodes */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute left-[7.14%] right-[7.14%] top-[34px] h-1 bg-white/15"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute left-[7.14%] right-[7.14%] top-[34px] h-1 origin-left bg-[#E5E56E] transition-transform duration-300"
+              style={{
+                transform: `scaleX(${activeIndex / (workflowStages.length - 1)})`,
+              }}
+            />
 
-              return (
-                <button
-                  key={stage.step}
-                  type="button"
-                  onClick={() => setActiveIndex(index)}
-                  onMouseEnter={() => setActiveIndex(index)}
-                  aria-pressed={isSelected}
-                  className={`group flex flex-col items-center p-3 text-center transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5E56E] ${
-                    isSelected ? "bg-white/12" : "bg-white/4 hover:bg-white/8"
-                  }`}
-                >
-                  <span
-                    className={`flex h-12 w-12 items-center justify-center font-display text-lg font-black transition-[transform,background-color,color] duration-200 ${
-                      isSelected
-                        ? "scale-110 bg-[#D30B40] text-white"
-                        : isPassed
-                        ? "bg-[#E5E56E] text-[#231F20]"
-                        : "bg-white/12 text-white/80"
+            <div className="relative grid grid-cols-7 gap-3">
+              {workflowStages.map((stage, index) => {
+                const isSelected = index === activeIndex;
+                const isPassed = index <= activeIndex;
+
+                return (
+                  <button
+                    key={stage.step}
+                    type="button"
+                    onClick={() => setActiveIndex(index)}
+                    onMouseEnter={() => setActiveIndex(index)}
+                    aria-pressed={isSelected}
+                    className={`group flex flex-col items-center p-3 text-center transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5E56E] ${
+                      isSelected ? "bg-white/12" : "bg-white/4 hover:bg-white/8"
                     }`}
                   >
-                    {stage.step}
-                  </span>
+                    <span
+                      className={`relative z-10 flex h-12 w-12 items-center justify-center font-display text-lg font-black transition-[transform,background-color,color] duration-200 ${
+                        isSelected
+                          ? "scale-110 bg-[#D30B40] text-white"
+                          : isPassed
+                          ? "bg-[#E5E56E] text-[#231F20]"
+                          : "bg-[#3A3637] text-white/80"
+                      }`}
+                    >
+                      {stage.step}
+                    </span>
 
-                  <span
-                    className={`mt-3 text-[11px] font-extrabold uppercase tracking-wider ${
-                      isSelected ? "text-[#E5E56E]" : "text-white/75"
-                    }`}
-                  >
-                    {stage.phaseTag}
-                  </span>
+                    <span
+                      className={`mt-3 text-[11px] font-extrabold uppercase tracking-wider ${
+                        isSelected ? "text-[#E5E56E]" : "text-white/75"
+                      }`}
+                    >
+                      {stage.phaseTag}
+                    </span>
 
-                  <span
-                    className={`mt-1 text-xs font-bold leading-snug ${
-                      isSelected ? "text-white" : "text-white/80"
-                    }`}
-                  >
-                    {stage.title}
-                  </span>
-                </button>
-              );
-            })}
+                    <span
+                      className={`mt-1 text-xs font-bold leading-snug ${
+                        isSelected ? "text-white" : "text-white/80"
+                      }`}
+                    >
+                      {stage.title}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           {/* Active Stage Detail Spotlight Panel */}
