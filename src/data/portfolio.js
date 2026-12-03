@@ -310,49 +310,33 @@ export const portfolioProjects = [
         alt: "Slide ringkasan empat fitur unggulan aplikasi Kalola",
         cropPosition: "object-top",
       },
+      "03-frame-problem-hook.svg": {
+        caption: "Konsep Frame 01: Problem Hook Pembukuan UMKM",
+        alt: "Konsep Frame 01 Kalola membahas masalah pembukuan kertas UMKM",
+        cropPosition: "object-center",
+      },
+      "04-frame-product-intro.svg": {
+        caption: "Konsep Frame 02: Perkenalan Asisten Usaha Kalola",
+        alt: "Konsep Frame 02 Kalola memperkenalkan aplikasi asisten usaha UMKM",
+        cropPosition: "object-center",
+      },
+      "05-frame-core-ui.svg": {
+        caption: "Konsep Frame 03: Pantau Stok & Transaksi dalam 1 Layar",
+        alt: "Konsep Frame 03 Kalola menampilkan antarmuka pantau stok dan transaksi",
+        cropPosition: "object-center",
+      },
+      "06-frame-arus-kas.svg": {
+        caption: "Konsep Frame 04: Ringkasan Arus Kas & Margin",
+        alt: "Konsep Frame 04 Kalola menampilkan ringkasan arus kas dan margin usaha",
+        cropPosition: "object-center",
+      },
+      "07-frame-cta-mockup.svg": {
+        caption: "Konsep Frame 05: Ajakan & Ringkasan Modul Kalola",
+        alt: "Konsep Frame 05 Kalola ajakan merapikan usaha dan ringkasan modul aplikasi",
+        cropPosition: "object-center",
+      },
     },
-    placeholderPhotos: [
-      {
-        id: "kalola-slot-1",
-        filename: "01-frame-problem-hook.jpg",
-        alt: "Slot foto Konsep Kalola Frame 01 Problem Hook",
-        caption: "Frame 01: Problem Hook Pembukuan UMKM",
-        cropPosition: "object-center",
-        expectedPath: "public/portfolio/kalola/",
-      },
-      {
-        id: "kalola-slot-2",
-        filename: "02-frame-product-intro.jpg",
-        alt: "Slot foto Konsep Kalola Frame 02 Product Intro",
-        caption: "Frame 02: Perkenalan Asisten Usaha Kalola",
-        cropPosition: "object-center",
-        expectedPath: "public/portfolio/kalola/",
-      },
-      {
-        id: "kalola-slot-3",
-        filename: "03-frame-core-ui.jpg",
-        alt: "Slot foto Konsep Kalola Frame 03 Core UI",
-        caption: "Frame 03: Pantau Stok & Transaksi",
-        cropPosition: "object-center",
-        expectedPath: "public/portfolio/kalola/",
-      },
-      {
-        id: "kalola-slot-4",
-        filename: "04-frame-arus-kas.jpg",
-        alt: "Slot foto Konsep Kalola Frame 04 Arus Kas",
-        caption: "Frame 04: Ringkasan Arus Kas & Margin",
-        cropPosition: "object-center",
-        expectedPath: "public/portfolio/kalola/",
-      },
-      {
-        id: "kalola-slot-5",
-        filename: "05-frame-cta-mockup.jpg",
-        alt: "Slot foto Konsep Kalola Frame 05 CTA dan Mockup",
-        caption: "Frame 05: Ajakan & Mockup Antarmuka",
-        cropPosition: "object-center",
-        expectedPath: "public/portfolio/kalola/",
-      },
-    ],
+    placeholderPhotos: [],
     frames: [
       {
         frame: "Frame 01",
@@ -406,7 +390,7 @@ export const portfolioProjects = [
     },
     beforeAfter: {
       hasPhotos: true,
-      note: "Proyek berstatus Konsep ini kini menampilkan 2 layar konsep UI mobile Kalola (katalog produk dan fitur unggulan) di galeri.",
+      note: "Proyek berstatus Konsep ini menampilkan 7 aset visual di galeri: 2 layar konsep UI mobile Kalola serta seri 5 frame materi promosi konsep (01–05).",
       beforeSummary:
         "Konsep awal berupa ide fitur manajemen usaha tanpa alur visual promosi yang terstruktur.",
       afterSummary:
@@ -455,57 +439,44 @@ export const portfolioProjects = [
         detail: "Bukan proyek klien nyata, murni simulasi kapabilitas deliverable",
       },
     ],
-    photoMeta: {},
-    placeholderPhotos: [
-      {
-        id: "sim-slot-1",
-        filename: "01-prototype-katalog.jpg",
-        alt: "Slot foto Simulasi Prototype Figma UI/UX Katalog",
-        caption: "Simulasi 01: Prototype Figma UI/UX Katalog",
+    photoMeta: {
+      "01-prototype-katalog.svg": {
+        caption: "Simulasi 01: Prototype Figma UI/UX Katalog Produk",
+        alt: "Simulasi artefak prototype Figma UI/UX katalog produk desktop dan mobile",
         cropPosition: "object-center",
-        expectedPath: "public/portfolio/layanan-digital-edukasi/",
       },
-      {
-        id: "sim-slot-2",
-        filename: "02-alur-pemesanan.jpg",
-        alt: "Slot foto Simulasi Desain Alur Pemesanan",
-        caption: "Simulasi 02: Prototype Alur Pemesanan",
+      "02-alur-pemesanan.svg": {
+        caption: "Simulasi 02: Prototype Alur Pemesanan 3-Tahap",
+        alt: "Simulasi artefak wireframe alur pemesanan 3 langkah hingga konfirmasi WhatsApp",
         cropPosition: "object-center",
-        expectedPath: "public/portfolio/layanan-digital-edukasi/",
       },
-      {
-        id: "sim-slot-3",
-        filename: "03-banner-marketplace.jpg",
-        alt: "Slot foto Simulasi Mockup Banner Marketplace",
-        caption: "Simulasi 03: Mockup Banner Marketplace",
+      "03-banner-marketplace.svg": {
+        caption: "Simulasi 03: Mockup Banner & Header Toko Marketplace",
+        alt: "Simulasi artefak banner utama toko marketplace rasio 2:1 dan badge unggulan",
         cropPosition: "object-center",
-        expectedPath: "public/portfolio/layanan-digital-edukasi/",
       },
-      {
-        id: "sim-slot-4",
-        filename: "04-listing-toko.jpg",
-        alt: "Slot foto Simulasi Mockup Listing Toko Online",
-        caption: "Simulasi 04: Mockup Listing Toko Online",
+      "04-listing-toko.svg": {
+        caption: "Simulasi 04: Mockup Listing & Template Foto Produk",
+        alt: "Simulasi artefak etalase grid produk seragam dan anatomi template frame produk",
         cropPosition: "object-center",
-        expectedPath: "public/portfolio/layanan-digital-edukasi/",
       },
-      {
-        id: "sim-slot-5",
-        filename: "05-audit-usability.jpg",
-        alt: "Slot foto Simulasi Cuplikan Laporan Audit Usability",
-        caption: "Simulasi 05: Laporan Audit Usability",
+      "05-audit-usability.svg": {
+        caption: "Simulasi 05: Cuplikan Laporan Audit Usability",
+        alt: "Simulasi artefak laporan evaluasi UX dengan skor navigasi, temuan kritis, dan anotasi layar",
         cropPosition: "object-center",
-        expectedPath: "public/portfolio/layanan-digital-edukasi/",
       },
-      {
-        id: "sim-slot-6",
-        filename: "06-modul-workshop.jpg",
-        alt: "Slot foto Simulasi Slide Modul Workshop Literasi Digital",
-        caption: "Simulasi 06: Slide Modul Workshop",
+      "06-modul-workshop.svg": {
+        caption: "Simulasi 06: Slide Modul Workshop Literasi Digital",
+        alt: "Simulasi artefak slide materi pelatihan dan lembar kerja praktik UMKM",
         cropPosition: "object-center",
-        expectedPath: "public/portfolio/layanan-digital-edukasi/",
       },
-    ],
+      "07-landing-page-website.svg": {
+        caption: "Simulasi 07: Desain Landing Page Website Responsif",
+        alt: "Simulasi artefak desain landing page bisnis desktop dan mobile untuk UMKM",
+        cropPosition: "object-center",
+      },
+    },
+    placeholderPhotos: [],
     simulationItems: [
       {
         id: "sim-figma-katalog",
@@ -579,8 +550,8 @@ export const portfolioProjects = [
       },
     ],
     beforeAfter: {
-      hasPhotos: false,
-      note: "Seluruh item dalam proyek ini berstatus Simulasi. Tambahkan tangkapan layar simulasi ke public/portfolio/layanan-digital-edukasi/ untuk menampilkan visual secara langsung.",
+      hasPhotos: true,
+      note: "Seluruh 7 visual artefak pada proyek berstatus Simulasi ini telah terpasang di galeri sebagai preview kapabilitas standar deliverable (bukan dokumentasi proyek klien nyata).",
       beforeSummary:
         "Gambaran kebutuhan digital UMKM yang sering masih berupa deskripsi umum tanpa referensi bentuk hasil.",
       afterSummary:

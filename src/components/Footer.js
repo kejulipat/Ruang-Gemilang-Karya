@@ -10,15 +10,23 @@ import { BrandLogo, HouseFlowerWatermark } from "./BrandPattern";
 const FOOTER_LINKS = [
   { label: "Tentang", href: "/#tentang" },
   { label: "Layanan", href: "/#layanan" },
+  { label: "Paket UMKM", href: "/#paket" },
   { label: "Alur Kerja", href: "/#alur-kerja" },
   { label: "Showcase Portofolio", href: "/portofolio" },
+  { label: "Testimoni", href: "/#testimoni" },
+  { label: "Edukasi & Checklist", href: "/edukasi" },
   { label: "Tim", href: "/#tim" },
+  { label: "FAQ", href: "/#faq" },
   { label: "Kontak", href: "/#kontak" },
 ];
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[#231F20] text-white">
+    <footer
+      id="footer"
+      data-section-label="Footer"
+      className="relative overflow-hidden bg-[#231F20] text-white md:snap-end"
+    >
       <HouseFlowerWatermark
         className="pointer-events-none absolute -bottom-24 -right-16 h-80 w-80 text-[#E5E56E]"
         opacity={0.05}
@@ -27,7 +35,7 @@ export default function Footer() {
       <div className="relative mx-auto max-w-7xl px-4 pb-10 pt-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 pb-12 md:grid-cols-12">
           {/* Bagian 1: Identitas Perusahaan + Monogram R.G. */}
-          <div className="md:col-span-5">
+          <div className="md:col-span-4">
             <div className="flex items-center gap-4">
               <div className="flex flex-col items-center bg-white/8 px-4 py-3">
                 <BrandLogo
@@ -61,11 +69,11 @@ export default function Footer() {
           </div>
 
           {/* Bagian 2: Navigasi */}
-          <div className="md:col-span-3">
+          <div className="md:col-span-4">
             <h3 className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#E5E56E]">
               Navigasi
             </h3>
-            <ul className="mt-4 grid grid-cols-2 gap-2.5 md:grid-cols-1">
+            <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-1">
               {FOOTER_LINKS.map((link) => (
                 <li key={link.href}>
                   <Link

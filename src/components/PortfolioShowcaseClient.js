@@ -99,7 +99,7 @@ export default function PortfolioShowcaseClient({
   return (
     <div className="bg-[#F7F7F0] text-[#231F20]">
       {/* Editorial Showcase Header */}
-      <section className="bg-white py-12 sm:py-16">
+      <section data-section-label="Showcase" className="bg-white py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav aria-label="Breadcrumb" className="text-xs font-bold">
             <ol className="flex flex-wrap items-center gap-2 text-[#231F20]/75">
@@ -157,7 +157,7 @@ export default function PortfolioShowcaseClient({
       </section>
 
       {/* Filter, View Mode & Crop Controls */}
-      <section className="bg-[#F7F7F0] pt-8">
+      <section data-section-label="Filter Karya" className="bg-[#F7F7F0] pt-8">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             {/* View Mode Toggle */}
@@ -278,7 +278,7 @@ export default function PortfolioShowcaseClient({
       </section>
 
       {/* Main Gallery Content */}
-      <section className="py-10 sm:py-14">
+      <section data-section-label="Galeri Karya" className="py-10 sm:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Empty State */}
           {((viewMode === "all-photos" && filteredPhotos.length === 0) ||
@@ -434,7 +434,10 @@ export default function PortfolioShowcaseClient({
       </section>
 
       {/* Bottom Consultation CTA */}
-      <section className="bg-[#231F20] py-14 text-white">
+      <section
+        data-section-label="Konsultasi"
+        className="bg-[#231F20] py-14 text-white"
+      >
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 sm:px-6 lg:flex-row lg:items-center lg:px-8">
           <div className="max-w-2xl">
             <h2 className="font-display text-3xl font-black uppercase text-[#E5E56E] sm:text-4xl">

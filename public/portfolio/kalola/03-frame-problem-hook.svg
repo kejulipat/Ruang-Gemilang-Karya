@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-labelledby="k01-title k01-desc">
+  <title id="k01-title">Konsep Frame 01 Kalola: Problem Hook Pembukuan UMKM</title>
+  <desc id="k01-desc">Frame promo konsep Kalola membahas masalah pencatatan pembukuan kertas dan nota terselip pada UMKM.</desc>
+  <rect width="1080" height="1080" fill="#F7F7F0"/>
+  <!-- Architectural grid -->
+  <g stroke="#231F20" stroke-opacity="0.08" stroke-width="1">
+    <line x1="72" y1="0" x2="72" y2="1080"/>
+    <line x1="1008" y1="0" x2="1008" y2="1080"/>
+    <line x1="0" y1="150" x2="1080" y2="150"/>
+    <line x1="0" y1="930" x2="1080" y2="930"/>
+  </g>
+
+  <!-- Outer Safe Frame Accent -->
+  <rect x="0" y="0" width="1080" height="24" fill="#D30B40"/>
+  <rect x="0" y="1056" width="1080" height="24" fill="#231F20"/>
+
+  <!-- Header Strip (Safe inside 4:3 crop) -->
+  <rect x="72" y="156" width="236" height="40" fill="#E5E56E" stroke="#231F20" stroke-width="3"/>
+  <text x="190" y="182" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="15" font-weight="700" fill="#231F20" letter-spacing="1">KONSEP FRAME 01</text>
+  <rect x="320" y="156" width="196" height="40" fill="#231F20"/>
+  <text x="418" y="182" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1">PROBLEM HOOK</text>
+  <text x="1008" y="182" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#231F20">KALOLA · SERI PROMO 1/5</text>
+
+  <!-- Main Headline Block -->
+  <text x="72" y="274" font-family="'Barlow Condensed','Arial Narrow','Impact',sans-serif" font-size="76" font-weight="800" fill="#231F20">MASIH CATAT PEMBUKUAN</text>
+  <text x="72" y="352" font-family="'Barlow Condensed','Arial Narrow','Impact',sans-serif" font-size="76" font-weight="800" fill="#D30B40">USAHA DI KERTAS?</text>
+  <text x="72" y="402" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="22" font-weight="600" fill="#231F20">Nota terselip dan stok tidak terpantau bikin untung bersih sulit dihitung.</text>
+
+  <!-- Illustration Card: Messy Paper Ledger vs Clarity Alert -->
+  <rect x="84" y="452" width="936" height="364" fill="#231F20"/>
+  <rect x="72" y="440" width="936" height="364" fill="#FFFFFF" stroke="#231F20" stroke-width="4"/>
+
+  <!-- Left: Paper Nota Chaos -->
+  <rect x="104" y="472" width="420" height="300" fill="#EAEAE0" stroke="#231F20" stroke-width="2.5"/>
+  <rect x="132" y="496" width="230" height="170" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <text x="150" y="528" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#231F20">NOTA MANUAL #?? </text>
+  <line x1="150" y1="544" x2="340" y2="544" stroke="#231F20" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="150" y="572" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" fill="#231F20" opacity="0.7">5x Snack Box .... 75rb</text>
+  <text x="150" y="596" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" fill="#D30B40" font-weight="700">Sisa stok: LUPA CATAT</text>
+  <text x="150" y="620" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" fill="#231F20" opacity="0.7">Kas masuk: ?????</text>
+
+  <!-- Overlapping second messy note -->
+  <rect x="274" y="576" width="224" height="168" fill="#E5E56E" stroke="#231F20" stroke-width="2.5"/>
+  <text x="294" y="612" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#231F20">BON BELANJA PASAR</text>
+  <line x1="294" y1="628" x2="478" y2="628" stroke="#231F20" stroke-width="2"/>
+  <text x="294" y="658" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="14" font-weight="700" fill="#D30B40">Tercecer / Rusak!</text>
+  <text x="294" y="684" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" fill="#231F20">Selisih kas harian</text>
+  <text x="294" y="706" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" fill="#231F20">sering tidak ketahuan.</text>
+
+  <!-- Right: 3 Pain Points -->
+  <rect x="554" y="472" width="422" height="86" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="554" y="472" width="14" height="86" fill="#D30B40"/>
+  <text x="584" y="506" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="18" font-weight="800" fill="#231F20">1. Nota Harian Mudah Hilang</text>
+  <text x="584" y="534" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" fill="#231F20" opacity="0.75">Rekap akhir minggu jadi memakan waktu.</text>
+
+  <rect x="554" y="578" width="422" height="86" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="554" y="578" width="14" height="86" fill="#D30B40"/>
+  <text x="584" y="612" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="18" font-weight="800" fill="#231F20">2. Stok Habis Mendadak</text>
+  <text x="584" y="640" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" fill="#231F20" opacity="0.75">Pesanan masuk tapi bahan baku terlewat.</text>
+
+  <rect x="554" y="684" width="422" height="88" fill="#231F20"/>
+  <text x="584" y="718" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="18" font-weight="800" fill="#E5E56E">3. Bingung Margin Bersih</text>
+  <text x="584" y="746" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" fill="#FFFFFF">Uang usaha &amp; uang pribadi tercampur.</text>
+
+  <!-- Bottom Safe Footer -->
+  <rect x="72" y="838" width="936" height="66" fill="#231F20"/>
+  <text x="100" y="878" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Geser untuk kenalan dengan solusi ringkasnya</text>
+  <rect x="794" y="850" width="194" height="42" fill="#E5E56E"/>
+  <text x="891" y="877" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="15" font-weight="700" fill="#231F20">GESER FRAME -&gt;</text>
+</svg>

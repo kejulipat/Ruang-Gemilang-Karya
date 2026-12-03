@@ -1,6 +1,25 @@
-import { JetBrains_Mono } from "next/font/google";
+import {
+  Barlow_Condensed,
+  JetBrains_Mono,
+  Plus_Jakarta_Sans,
+} from "next/font/google";
 import "./globals.css";
 import RulerScrollbar from "@/components/RulerScrollbar";
+import FloatingActions from "@/components/FloatingActions";
+
+const barlowCondensed = Barlow_Condensed({
+  variable: "--font-barlow-condensed",
+  subsets: ["latin"],
+  weight: ["700", "800"],
+  display: "swap",
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  variable: "--font-plus-jakarta",
+  subsets: ["latin"],
+  weight: ["400", "600", "700", "800"],
+  display: "swap",
+});
 
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
@@ -8,6 +27,21 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["400", "500", "700"],
   display: "swap",
 });
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": ["Organization", "ProfessionalService"],
+  name: "PT Ruang Gemilang Kreatif",
+  alternateName: "Ruang Kreatif UMKM",
+  url: "https://ruang2k.vercel.app",
+  email: "ruanggemilangkreatif@gmail.com",
+  logo: "https://ruang2k.vercel.app/logo/logo-mark-magenta.png",
+  image: "https://ruang2k.vercel.app/og-image.png",
+  description:
+    "Agensi kreatif dan digital yang membantu UMKM naik kelas melalui layanan konten media sosial, branding & kemasan, UI/UX, serta pendampingan digital.",
+  slogan: "Bersinar Bersama",
+  areaServed: "ID",
+};
 
 export const metadata = {
   metadataBase: new URL("https://ruang2k.vercel.app"),
@@ -67,23 +101,20 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="id" className={`${jetbrainsMono.variable} scroll-smooth`}>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
-        <link
-          href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html
+      lang="id"
+      className={`${barlowCondensed.variable} ${plusJakartaSans.variable} ${jetbrainsMono.variable} scroll-smooth`}
+    >
       <body className="min-h-screen flex flex-col bg-white text-[#231F20] antialiased selection:bg-[#E5E56E] selection:text-[#231F20]">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationJsonLd),
+          }}
+        />
         <RulerScrollbar />
         {children}
+        <FloatingActions />
       </body>
     </html>
   );

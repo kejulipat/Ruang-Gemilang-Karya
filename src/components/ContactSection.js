@@ -4,14 +4,16 @@ import {
   getWhatsAppUrl,
 } from "@/data/contact";
 import { HouseFlowerWatermark } from "./BrandPattern";
+import ConsultationForm from "./ConsultationForm";
 
 export default function ContactSection() {
   return (
     <section
       id="kontak"
-      className="scroll-mt-20 bg-[#F7F7F0] py-16 text-[#231F20] sm:py-24"
+      data-section-label="Kontak"
+      className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden bg-[#E5E56E] p-8 text-[#231F20] sm:p-12 lg:p-16">
           <HouseFlowerWatermark
             className="pointer-events-none absolute -right-16 -top-16 h-72 w-72 text-[#D30B40]"
@@ -141,6 +143,9 @@ export default function ContactSection() {
             </p>
           </div>
         </div>
+
+        {/* Interactive UMKM Consultation Brief Form */}
+        <ConsultationForm />
       </div>
     </section>
   );

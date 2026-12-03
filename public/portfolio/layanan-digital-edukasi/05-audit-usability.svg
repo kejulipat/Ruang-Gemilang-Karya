@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title-05 desc-05">
+  <title id="title-05">Simulasi Artefak 05: Cuplikan Laporan Audit Usability</title>
+  <desc id="desc-05">Simulasi halaman laporan audit usability yang memetakan skor navigasi, temuan UX, dan prioritas perbaikan.</desc>
+  <rect width="1200" height="900" fill="#F7F7F0"/>
+  <g stroke="#231F20" stroke-opacity="0.08" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="900"/>
+    <line x1="1140" y1="0" x2="1140" y2="900"/>
+    <line x1="820" y1="120" x2="820" y2="820"/>
+  </g>
+
+  <!-- Top Bar -->
+  <rect x="0" y="0" width="1200" height="120" fill="#231F20"/>
+  <rect x="60" y="28" width="230" height="34" fill="#245B8F" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="175" y="50" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1.5">SIMULASI ARTEFAK 05/07</text>
+  <rect x="304" y="28" width="190" height="34" fill="#E5E56E"/>
+  <text x="399" y="50" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#231F20" letter-spacing="1">AUDIT USABILITY</text>
+  <text x="60" y="98" font-family="'Barlow Condensed','Arial Narrow','Impact',sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="1">CUPLIKAN LAPORAN EVALUASI &amp; AUDIT UX</text>
+  <text x="1140" y="50" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#E5E56E">PT RUANG GEMILANG KREATIF</text>
+  <text x="1140" y="96" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" fill="#F7F7F0" opacity="0.8">NON-KLIEN · STANDAR DELIVERABLE</text>
+
+  <!-- Top KPI Cards -->
+  <rect x="68" y="160" width="234" height="126" fill="#231F20"/>
+  <rect x="60" y="152" width="234" height="126" fill="#E5E56E" stroke="#231F20" stroke-width="3"/>
+  <text x="80" y="180" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">SKOR NAVIGASI AWAL</text>
+  <text x="80" y="232" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="48" font-weight="800" fill="#231F20">64 / 100</text>
+  <text x="80" y="260" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#231F20">Target pasca perbaikan: 90+</text>
+
+  <rect x="322" y="160" width="234" height="126" fill="#231F20"/>
+  <rect x="314" y="152" width="234" height="126" fill="#D30B40" stroke="#231F20" stroke-width="3"/>
+  <text x="334" y="180" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#FFFFFF">HAMBATAN ALUR BELI</text>
+  <text x="334" y="232" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="48" font-weight="800" fill="#FFFFFF">3 KRITIS</text>
+  <text x="334" y="260" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Fokus di layar mobile 390px</text>
+
+  <rect x="576" y="160" width="234" height="126" fill="#231F20"/>
+  <rect x="568" y="152" width="234" height="126" fill="#66CC69" stroke="#231F20" stroke-width="3"/>
+  <text x="588" y="180" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">AKSI PRIORITAS</text>
+  <text x="588" y="232" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="48" font-weight="800" fill="#231F20">4 QUICK WIN</text>
+  <text x="588" y="260" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#231F20">Dapat diterapkan dalam 3 hari</text>
+
+  <!-- Findings Matrix (Left) -->
+  <rect x="68" y="314" width="742" height="474" fill="#231F20"/>
+  <rect x="60" y="306" width="742" height="474" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+  <rect x="60" y="306" width="742" height="46" fill="#231F20"/>
+  <text x="80" y="335" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#E5E56E">MATRIKS TEMUAN &amp; REKOMENDASI PERBAIKAN</text>
+
+  <!-- Row 1 -->
+  <rect x="80" y="372" width="702" height="118" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="96" y="388" width="96" height="28" fill="#D30B40"/>
+  <text x="144" y="407" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#FFFFFF">F-01 TINGGI</text>
+  <text x="208" y="408" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="800" fill="#231F20">Tombol Pesan tertutup bar navigasi bawah di mobile</text>
+  <text x="96" y="438" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" fill="#231F20" opacity="0.8">Dampak: Pengguna gagal klik checkout pada viewport kecil sehingga batal order.</text>
+  <rect x="96" y="452" width="670" height="26" fill="#66CC69" stroke="#231F20" stroke-width="1.5"/>
+  <text x="108" y="470" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">SOLUSI: Tambah safe-padding bawah 72px dan gunakan tombol kontras penuh.</text>
+
+  <!-- Row 2 -->
+  <rect x="80" y="504" width="702" height="118" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="96" y="520" width="96" height="28" fill="#E5E56E" stroke="#231F20" stroke-width="1.5"/>
+  <text x="144" y="539" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">F-02 SEDANG</text>
+  <text x="208" y="540" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="800" fill="#231F20">Informasi harga &amp; berat bersih tidak sejajar antar kartu</text>
+  <text x="96" y="570" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" fill="#231F20" opacity="0.8">Dampak: Calon pembeli lambat membandingkan harga satuan dan paket bundle.</text>
+  <rect x="96" y="584" width="670" height="26" fill="#FFFFFF" stroke="#231F20" stroke-width="1.5"/>
+  <text x="108" y="602" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#245B8F">SOLUSI: Kunci posisi badge neto di kiri atas dan harga di baris terbawah kartu.</text>
+
+  <!-- Row 3 -->
+  <rect x="80" y="636" width="702" height="118" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="96" y="652" width="96" height="28" fill="#245B8F"/>
+  <text x="144" y="671" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#FFFFFF">F-03 RENDAH</text>
+  <text x="208" y="672" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="800" fill="#231F20">Status tab filter aktif kurang kontras di luar ruangan</text>
+  <text x="96" y="702" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" fill="#231F20" opacity="0.8">Dampak: Pengguna tidak sadar filter kategori masih aktif saat mencari menu lain.</text>
+  <rect x="96" y="716" width="670" height="26" fill="#FFFFFF" stroke="#231F20" stroke-width="1.5"/>
+  <text x="108" y="734" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">SOLUSI: Gunakan latar #231F20 + teks #E5E56E untuk state tab aktif.</text>
+
+  <!-- Right Annotated Screen -->
+  <rect x="838" y="160" width="310" height="628" fill="#231F20"/>
+  <rect x="830" y="152" width="310" height="628" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+  <rect x="830" y="152" width="310" height="46" fill="#245B8F"/>
+  <text x="985" y="180" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" font-weight="700" fill="#FFFFFF">PETA ANOTASI LAYAR</text>
+
+  <rect x="854" y="220" width="262" height="534" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="870" y="240" width="230" height="34" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <text x="884" y="262" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" fill="#231F20">Filter: Semua | Promo</text>
+  <!-- Hotspot F-03 -->
+  <rect x="1062" y="232" width="32" height="24" fill="#245B8F"/>
+  <text x="1078" y="248" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#FFFFFF">F3</text>
+
+  <rect x="870" y="294" width="230" height="170" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <rect x="886" y="310" width="198" height="90" fill="#EAEAE0"/>
+  <text x="886" y="424" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" font-weight="800" fill="#231F20">Nama Produk</text>
+  <text x="886" y="446" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="20" font-weight="800" fill="#D30B40">Rp25.000</text>
+  <!-- Hotspot F-02 -->
+  <rect x="1062" y="420" width="32" height="24" fill="#E5E56E" stroke="#231F20" stroke-width="1.5"/>
+  <text x="1078" y="436" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">F2</text>
+
+  <rect x="870" y="484" width="230" height="140" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <rect x="886" y="500" width="198" height="80" fill="#EAEAE0"/>
+  <text x="886" y="604" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" font-weight="800" fill="#231F20">Ringkasan Order</text>
+
+  <!-- Overlapping CTA issue mockup -->
+  <rect x="870" y="676" width="230" height="44" fill="#231F20"/>
+  <text x="985" y="703" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">CHECKOUT SEKARANG</text>
+  <rect x="870" y="698" width="230" height="34" fill="#D30B40" fill-opacity="0.92" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="985" y="720" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#FFFFFF">F1: TERTUTUP STICKY NAV</text>
+
+  <!-- Bottom Bar -->
+  <rect x="0" y="820" width="1200" height="80" fill="#231F20"/>
+  <text x="60" y="866" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#E5E56E">METODE AUDIT:</text>
+  <text x="200" y="866" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Skor Kejelasan Navigasi  ·  Temuan Hambatan Alur Beli  ·  Prioritas Perbaikan UX</text>
+  <text x="1140" y="866" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" fill="#66CC69">SIMULASI KAPABILITAS</text>
+</svg>

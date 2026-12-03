@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title-03 desc-03">
+  <title id="title-03">Simulasi Artefak 03: Mockup Banner Marketplace</title>
+  <desc id="desc-03">Simulasi tata letak header dan banner toko marketplace 2:1 dengan badge produk unggulan.</desc>
+  <rect width="1200" height="900" fill="#F7F7F0"/>
+  <g stroke="#231F20" stroke-opacity="0.08" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="900"/>
+    <line x1="1140" y1="0" x2="1140" y2="900"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+  </g>
+
+  <!-- Top Bar -->
+  <rect x="0" y="0" width="1200" height="120" fill="#231F20"/>
+  <rect x="60" y="28" width="230" height="34" fill="#D30B40" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="175" y="50" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1.5">SIMULASI ARTEFAK 03/07</text>
+  <rect x="304" y="28" width="220" height="34" fill="#E5E56E"/>
+  <text x="414" y="50" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#231F20" letter-spacing="1">TOKO MARKETPLACE</text>
+  <text x="60" y="98" font-family="'Barlow Condensed','Arial Narrow','Impact',sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="1">MOCKUP BANNER &amp; HEADER TOKO MARKETPLACE</text>
+  <text x="1140" y="50" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#E5E56E">PT RUANG GEMILANG KREATIF</text>
+  <text x="1140" y="96" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" fill="#F7F7F0" opacity="0.8">NON-KLIEN · STANDAR DELIVERABLE</text>
+
+  <!-- Main Storefront Frame -->
+  <rect x="70" y="158" width="1068" height="624" fill="#231F20"/>
+  <rect x="60" y="148" width="1068" height="624" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+
+  <!-- Store Profile Header -->
+  <rect x="60" y="148" width="1068" height="92" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <rect x="88" y="166" width="56" height="56" fill="#231F20"/>
+  <text x="116" y="202" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="24" font-weight="800" fill="#E5E56E">UMKM</text>
+  <text x="164" y="190" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="20" font-weight="800" fill="#231F20">Nusantara Rasa Official Store</text>
+  <text x="164" y="216" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" fill="#231F20" opacity="0.75">RATING 4.9/5  ·  BALAS CHAT &lt; 10 MENIT  ·  KOTA SEMARANG</text>
+  <rect x="860" y="174" width="116" height="40" fill="#66CC69" stroke="#231F20" stroke-width="2"/>
+  <text x="918" y="199" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="800" fill="#231F20">+ IKUTI TOKO</text>
+  <rect x="988" y="174" width="112" height="40" fill="#231F20"/>
+  <text x="1044" y="199" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">CHAT ADMIN</text>
+
+  <!-- 2:1 Hero Banner Mockup -->
+  <rect x="88" y="264" width="1012" height="360" fill="#D30B40" stroke="#231F20" stroke-width="3"/>
+  <!-- Right Split Panel inside Banner -->
+  <rect x="640" y="264" width="460" height="360" fill="#E5E56E" stroke="#231F20" stroke-width="3"/>
+  <!-- Top Shipping Ribbon inside Banner -->
+  <rect x="88" y="264" width="1012" height="42" fill="#231F20"/>
+  <text x="112" y="290" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#E5E56E">BANNER UTAMA 2:1  ·  PACKAGING AMAN BUBBLE WRAP  ·  ORDER SEBELUM 15.00 KIRIM HARI INI</text>
+
+  <!-- Banner Copy Left -->
+  <rect x="120" y="332" width="188" height="30" fill="#FFFFFF"/>
+  <text x="214" y="352" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" font-weight="700" fill="#D30B40">PROMO BUNDLE UMKM</text>
+  <text x="120" y="422" font-family="'Barlow Condensed','Arial Narrow','Impact',sans-serif" font-size="62" font-weight="800" fill="#FFFFFF">HEMAT HINGGA 20%</text>
+  <text x="120" y="476" font-family="'Barlow Condensed','Arial Narrow','Impact',sans-serif" font-size="44" font-weight="800" fill="#E5E56E">PAKET CEMILAN KELUARGA</text>
+  <text x="120" y="518" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">Tersedia kemasan pouch kedap udara &amp; gift box siap kirim.</text>
+  <rect x="120" y="544" width="224" height="48" fill="#231F20"/>
+  <text x="232" y="574" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="800" fill="#E5E56E">KLAIM VOUCHER TOKO -&gt;</text>
+
+  <!-- Banner Visual Mockup Right -->
+  <rect x="692" y="346" width="210" height="240" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+  <rect x="712" y="366" width="170" height="90" fill="#245B8F" stroke="#231F20" stroke-width="2"/>
+  <text x="797" y="418" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">POUCH 200G</text>
+  <text x="712" y="492" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="16" font-weight="800" fill="#231F20">Varian Original</text>
+  <text x="712" y="518" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" fill="#231F20">HALAL · P-IRT RESMI</text>
+  <rect x="712" y="534" width="170" height="34" fill="#66CC69" stroke="#231F20" stroke-width="2"/>
+  <text x="797" y="556" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="20" font-weight="800" fill="#231F20">BEST SELLER #1</text>
+
+  <rect x="928" y="380" width="144" height="174" fill="#231F20"/>
+  <text x="1000" y="422" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" fill="#E5E56E">BONUS</text>
+  <text x="1000" y="468" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">3+1</text>
+  <text x="1000" y="502" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">TIAP BUNDLE</text>
+  <rect x="944" y="518" width="112" height="22" fill="#D30B40"/>
+  <text x="1000" y="533" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="10" font-weight="700" fill="#FFFFFF">STOK TERBATAS</text>
+
+  <!-- 3 Lower Feature Strips -->
+  <rect x="88" y="646" width="324" height="98" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="104" y="662" width="108" height="24" fill="#66CC69" stroke="#231F20" stroke-width="1.5"/>
+  <text x="158" y="678" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">VOUCHER 10%</text>
+  <text x="104" y="712" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="16" font-weight="800" fill="#231F20">Diskon Pembelian Pertama</text>
+  <text x="104" y="732" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" fill="#231F20" opacity="0.75">Min. belanja Rp50.000</text>
+
+  <rect x="432" y="646" width="324" height="98" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="448" y="662" width="124" height="24" fill="#245B8F"/>
+  <text x="510" y="678" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#FFFFFF">PENGIRIMAN</text>
+  <text x="448" y="712" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="16" font-weight="800" fill="#231F20">Reguler, Instant &amp; COD</text>
+  <text x="448" y="732" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" fill="#231F20" opacity="0.75">Gratis dus pengaman</text>
+
+  <rect x="776" y="646" width="324" height="98" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="792" y="662" width="124" height="24" fill="#E5E56E" stroke="#231F20" stroke-width="1.5"/>
+  <text x="854" y="678" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">GARANSI FRESH</text>
+  <text x="792" y="712" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="16" font-weight="800" fill="#231F20">Produksi Batch Terbaru</text>
+  <text x="792" y="732" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" fill="#231F20" opacity="0.75">Kualitas terjaga sampai rumah</text>
+
+  <!-- Bottom Bar -->
+  <rect x="0" y="820" width="1200" height="80" fill="#231F20"/>
+  <text x="60" y="866" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#E5E56E">ELEMEN DESAIN:</text>
+  <text x="210" y="866" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Banner Utama Toko 2:1  ·  Badge Produk Unggulan  ·  Pita Informasi Pengiriman</text>
+  <text x="1140" y="866" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" fill="#66CC69">SIMULASI KAPABILITAS</text>
+</svg>

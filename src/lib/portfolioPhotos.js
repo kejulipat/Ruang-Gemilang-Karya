@@ -3,7 +3,7 @@ import path from "node:path";
 import { portfolioProjects } from "@/data/portfolio";
 
 const PORTFOLIO_ROOT = path.join(process.cwd(), "public", "portfolio");
-const IMAGE_EXTENSIONS = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif"]);
+const IMAGE_EXTENSIONS = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif", ".svg"]);
 
 function formatFilenameCaption(filename) {
   const withoutExt = filename.replace(/\.[^/.]+$/, "");

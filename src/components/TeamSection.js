@@ -4,9 +4,10 @@ export default function TeamSection() {
   return (
     <section
       id="tim"
-      className="scroll-mt-20 bg-white py-16 text-[#231F20] sm:py-24"
+      data-section-label="Tim"
+      className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center bg-white py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center bg-[#231F20] px-3.5 py-1 text-xs font-extrabold uppercase tracking-[0.16em] text-[#E5E56E]">

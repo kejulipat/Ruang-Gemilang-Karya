@@ -6,7 +6,8 @@ export default function HeroSection() {
   return (
     <section
       id="beranda"
-      className="relative overflow-hidden bg-[#231F20] text-white"
+      data-section-label="Beranda"
+      className="relative flex min-h-[calc(100svh-4.5rem)] flex-col justify-center overflow-hidden bg-[#231F20] text-white scroll-mt-18 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
     >
       {/* Geometric house-flower watermark backdrop */}
       <HouseFlowerWatermark
@@ -14,7 +15,7 @@ export default function HeroSection() {
         opacity={0.04}
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-12 sm:px-6 sm:pb-20 sm:pt-16 lg:px-8 lg:pb-24 lg:pt-20">
+      <div className="relative mx-auto w-full max-w-7xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left Column: Brand Headline, Narrative, CTAs, and 4 Focus Pillars */}
           <div className="lg:col-span-7">

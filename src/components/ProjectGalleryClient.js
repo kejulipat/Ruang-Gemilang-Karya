@@ -29,7 +29,10 @@ export default function ProjectGalleryClient({ project, otherProjects = [] }) {
   return (
     <div className="bg-[#F7F7F0] text-[#231F20]">
       {/* Project Header */}
-      <section className="bg-white py-12 sm:py-16">
+      <section
+        data-section-label={project.title}
+        className="bg-white py-12 sm:py-16"
+      >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav aria-label="Breadcrumb" className="text-xs font-bold">
             <ol className="flex flex-wrap items-center gap-2 text-[#231F20]/75">
@@ -109,7 +112,7 @@ export default function ProjectGalleryClient({ project, otherProjects = [] }) {
       </section>
 
       {/* Multi-Photo Gallery Section */}
-      <section className="py-12 sm:py-16">
+      <section data-section-label="Galeri Foto" className="py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-6 flex flex-col gap-4 bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
             <div>

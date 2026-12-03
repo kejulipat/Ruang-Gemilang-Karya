@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title-06 desc-06">
+  <title id="title-06">Simulasi Artefak 06: Slide Modul Workshop Literasi Digital</title>
+  <desc id="desc-06">Simulasi dek materi pelatihan dan lembar kerja praktik mandiri workshop literasi digital UMKM.</desc>
+  <rect width="1200" height="900" fill="#F7F7F0"/>
+  <g stroke="#231F20" stroke-opacity="0.08" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="900"/>
+    <line x1="1140" y1="0" x2="1140" y2="900"/>
+    <line x1="700" y1="120" x2="700" y2="820"/>
+  </g>
+
+  <!-- Top Bar -->
+  <rect x="0" y="0" width="1200" height="120" fill="#231F20"/>
+  <rect x="60" y="28" width="230" height="34" fill="#E5E56E" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="175" y="50" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#231F20" letter-spacing="1.5">SIMULASI ARTEFAK 06/07</text>
+  <rect x="304" y="28" width="220" height="34" fill="#66CC69"/>
+  <text x="414" y="50" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#231F20" letter-spacing="1">EDUKASI &amp; WORKSHOP</text>
+  <text x="60" y="98" font-family="'Barlow Condensed','Arial Narrow','Impact',sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="1">SLIDE MODUL WORKSHOP LITERASI DIGITAL UMKM</text>
+  <text x="1140" y="50" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#E5E56E">PT RUANG GEMILANG KREATIF</text>
+  <text x="1140" y="96" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" fill="#F7F7F0" opacity="0.8">NON-KLIEN · STANDAR DELIVERABLE</text>
+
+  <!-- Main Presentation Slide (Left) -->
+  <rect x="68" y="164" width="610" height="430" fill="#231F20"/>
+  <rect x="60" y="156" width="610" height="430" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+  <rect x="60" y="156" width="610" height="132" fill="#E5E56E" stroke="#231F20" stroke-width="2"/>
+  <rect x="86" y="178" width="150" height="26" fill="#231F20"/>
+  <text x="161" y="196" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#FFFFFF">MODUL SESI 02</text>
+  <text x="86" y="244" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="38" font-weight="800" fill="#231F20">MERAPIKAN KATALOG &amp; PESAN JUALAN</text>
+  <text x="86" y="272" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="14" font-weight="700" fill="#231F20">Panduan praktis tanpa istilah teknis yang rumit</text>
+
+  <!-- 3 Pillars on Slide -->
+  <rect x="86" y="314" width="174" height="240" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="86" y="314" width="174" height="38" fill="#231F20"/>
+  <text x="102" y="338" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#E5E56E">01. KENALI BUYER</text>
+  <text x="102" y="378" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" font-weight="800" fill="#231F20">Siapa yang beli?</text>
+  <text x="102" y="404" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.8">Petakan kebutuhan</text>
+  <text x="102" y="424" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.8">harian atau acara</text>
+  <text x="102" y="444" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.8">khusus pelanggan.</text>
+  <rect x="102" y="502" width="142" height="32" fill="#FFFFFF" stroke="#231F20" stroke-width="1.5"/>
+  <text x="173" y="523" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">15 MENIT DISKUSI</text>
+
+  <rect x="278" y="314" width="174" height="240" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="278" y="314" width="174" height="38" fill="#245B8F"/>
+  <text x="294" y="338" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#FFFFFF">02. FOTO &amp; HARGA</text>
+  <text x="294" y="378" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" font-weight="800" fill="#231F20">Jelas dalam 3 detik</text>
+  <text x="294" y="404" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.8">Cahaya terang,</text>
+  <text x="294" y="424" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.8">harga satuan &amp;</text>
+  <text x="294" y="444" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.8">paket langsung terbaca.</text>
+  <rect x="294" y="502" width="142" height="32" fill="#FFFFFF" stroke="#231F20" stroke-width="1.5"/>
+  <text x="365" y="523" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#245B8F">DEMO PRAKTIK</text>
+
+  <rect x="470" y="314" width="174" height="240" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="470" y="314" width="174" height="38" fill="#D30B40"/>
+  <text x="486" y="338" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#FFFFFF">03. ALUR ORDER</text>
+  <text x="486" y="378" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" font-weight="800" fill="#231F20">1 Klik ke WhatsApp</text>
+  <text x="486" y="404" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.8">Gunakan format chat</text>
+  <text x="486" y="424" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.8">siap kirim agar</text>
+  <text x="486" y="444" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.8">pesanan tidak hilang.</text>
+  <rect x="486" y="502" width="142" height="32" fill="#66CC69" stroke="#231F20" stroke-width="1.5"/>
+  <text x="557" y="523" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">LATIHAN LANGSUNG</text>
+
+  <!-- Lower Agenda Timeline (Left) -->
+  <rect x="68" y="622" width="610" height="164" fill="#231F20"/>
+  <rect x="60" y="614" width="610" height="164" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+  <text x="86" y="646" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" font-weight="700" fill="#245B8F">AGENDA SESI INTERAKTIF (90 MENIT)</text>
+  <rect x="86" y="668" width="176" height="84" fill="#EAEAE0" stroke="#231F20" stroke-width="2"/>
+  <text x="102" y="694" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="22" font-weight="800" fill="#231F20">00 - 30 MENIT</text>
+  <text x="102" y="720" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#231F20">Bedah Studi Kasus</text>
+  <text x="102" y="738" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="11" fill="#231F20" opacity="0.75">Contoh nyata UMKM</text>
+
+  <rect x="278" y="668" width="186" height="84" fill="#E5E56E" stroke="#231F20" stroke-width="2"/>
+  <text x="294" y="694" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="22" font-weight="800" fill="#231F20">30 - 75 MENIT</text>
+  <text x="294" y="720" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#231F20">Praktik Mandiri</text>
+  <text x="294" y="738" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="11" fill="#231F20" opacity="0.8">Isi lembar kerja usaha</text>
+
+  <rect x="480" y="668" width="164" height="84" fill="#66CC69" stroke="#231F20" stroke-width="2"/>
+  <text x="496" y="694" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="22" font-weight="800" fill="#231F20">75 - 90 MENIT</text>
+  <text x="496" y="720" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#231F20">Review &amp; Q&amp;A</text>
+  <text x="496" y="738" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="11" fill="#231F20" opacity="0.8">Umpan balik langsung</text>
+
+  <!-- Right: Lembar Kerja Checklist -->
+  <rect x="708" y="164" width="440" height="622" fill="#231F20"/>
+  <rect x="700" y="156" width="440" height="622" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+  <rect x="700" y="156" width="440" height="62" fill="#231F20"/>
+  <text x="726" y="194" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="26" font-weight="800" fill="#E5E56E">LEMBAR KERJA PRAKTIK UMKM</text>
+
+  <!-- Checklist Rows -->
+  <rect x="726" y="242" width="388" height="84" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="744" y="264" width="28" height="28" fill="#66CC69" stroke="#231F20" stroke-width="2"/>
+  <text x="758" y="284" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="16" font-weight="700" fill="#231F20">v</text>
+  <text x="790" y="278" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="800" fill="#231F20">Bio Profil &amp; Lokasi Jelas</text>
+  <text x="790" y="302" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.75">Sebutkan produk utama + jam buka + kota.</text>
+
+  <rect x="726" y="342" width="388" height="84" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="744" y="364" width="28" height="28" fill="#66CC69" stroke="#231F20" stroke-width="2"/>
+  <text x="758" y="384" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="16" font-weight="700" fill="#231F20">v</text>
+  <text x="790" y="378" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="800" fill="#231F20">Tautan Pemesanan 1 Klik</text>
+  <text x="790" y="402" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.75">Arahkan calon pembeli langsung ke chat order.</text>
+
+  <rect x="726" y="442" width="388" height="84" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="744" y="464" width="28" height="28" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <text x="790" y="478" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="800" fill="#231F20">3 Foto Produk Pencahayaan Terang</text>
+  <text x="790" y="502" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.75">Tampak depan, detail isi, dan kemasan siap kirim.</text>
+
+  <rect x="726" y="542" width="388" height="84" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="744" y="564" width="28" height="28" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <text x="790" y="578" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="800" fill="#231F20">Template Balasan Chat Cepat</text>
+  <text x="790" y="602" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.75">Siapkan format daftar harga &amp; rekening.</text>
+
+  <rect x="726" y="652" width="388" height="96" fill="#245B8F"/>
+  <text x="748" y="684" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" font-weight="700" fill="#E5E56E">LUARAN PESERTA:</text>
+  <text x="748" y="712" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1 Katalog Ringkas + 1 Format Order Siap Pakai</text>
+  <text x="748" y="734" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" fill="#FFFFFF" opacity="0.85">FORMAT: PDF CETAK &amp; SLIDE PRESENTASI</text>
+
+  <!-- Bottom Bar -->
+  <rect x="0" y="820" width="1200" height="80" fill="#231F20"/>
+  <text x="60" y="866" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#E5E56E">MATERI PELATIHAN:</text>
+  <text x="236" y="866" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Agenda Sesi Interaktif  ·  Studi Kasus Sederhana  ·  Checklist Praktik Mandiri</text>
+  <text x="1140" y="866" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" fill="#66CC69">SIMULASI KAPABILITAS</text>
+</svg>

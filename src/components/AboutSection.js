@@ -4,13 +4,15 @@ import CompanyValues from "./CompanyValues";
 
 export default function AboutSection() {
   return (
-    <section
-      id="tentang"
-      className="scroll-mt-20 bg-[#F7F7F0] py-16 text-[#231F20] sm:py-24"
-    >
-      <div className="mx-auto max-w-7xl space-y-16 px-4 sm:px-6 lg:space-y-20 lg:px-8">
-        {/* Part 1: Company Overview + Target Markets + Vision & 5 Missions */}
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+    <>
+      <section
+        id="tentang"
+        data-section-label="Tentang"
+        className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+      >
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          {/* Part 1: Company Overview + Target Markets + Vision & 5 Missions */}
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Gambaran Umum & Target Pasar UMKM */}
           <div className="lg:col-span-6">
             <span className="inline-flex items-center bg-[#231F20] px-3.5 py-1 text-xs font-bold uppercase tracking-[0.16em] text-[#E5E56E]">
@@ -118,13 +120,30 @@ export default function AboutSection() {
             </div>
           </div>
         </div>
+        </div>
+      </section>
 
-        {/* Part 2: Logo Philosophy */}
-        <LogoPhilosophy />
+      <section
+        id="filosofi-logo"
+        data-section-label="Filosofi Logo"
+        className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center border-t border-[#231F20]/10 bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+      >
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          {/* Part 2: Logo Philosophy */}
+          <LogoPhilosophy />
+        </div>
+      </section>
 
-        {/* Part 3: 4 Company Values */}
-        <CompanyValues />
-      </div>
-    </section>
+      <section
+        id="nilai"
+        data-section-label="Nilai Kami"
+        className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center border-t border-[#231F20]/10 bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+      >
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          {/* Part 3: 4 Company Values */}
+          <CompanyValues />
+        </div>
+      </section>
+    </>
   );
 }

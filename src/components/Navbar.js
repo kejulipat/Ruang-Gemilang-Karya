@@ -9,9 +9,16 @@ import { getWhatsAppUrl } from "@/data/contact";
 const NAV_ITEMS = [
   { id: "tentang", label: "Tentang", href: "/#tentang" },
   { id: "layanan", label: "Layanan", href: "/#layanan" },
+  { id: "paket", label: "Paket", href: "/#paket" },
   { id: "alur-kerja", label: "Alur Kerja", href: "/#alur-kerja" },
   { id: "portofolio", label: "Portofolio", href: "/portofolio" },
+  { id: "edukasi", label: "Edukasi", href: "/edukasi" },
   { id: "tim", label: "Tim", href: "/#tim" },
+];
+
+const MOBILE_NAV_ITEMS = [
+  ...NAV_ITEMS,
+  { id: "faq", label: "FAQ", href: "/#faq" },
 ];
 
 export default function Navbar() {
@@ -21,6 +28,7 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
 
   const isPortfolioRoute = pathname.startsWith("/portofolio");
+  const isEdukasiRoute = pathname.startsWith("/edukasi");
 
   useEffect(() => {
     let ticking = false;
@@ -42,18 +50,48 @@ export default function Navbar() {
   useEffect(() => {
     if (pathname !== "/") return;
 
-    const sectionIds = [...NAV_ITEMS.map((item) => item.id), "kontak"];
+    const sectionIds = [
+      "beranda",
+      "tentang",
+      "filosofi-logo",
+      "nilai",
+      "layanan",
+      "paket",
+      "alur-kerja",
+      "portofolio",
+      "strip-foto",
+      "testimoni",
+      "edukasi",
+      "tim",
+      "faq",
+      "kontak",
+    ];
     const elements = sectionIds
       .map((id) => document.getElementById(id))
       .filter(Boolean);
 
     if (elements.length === 0) return;
 
+    const mapToNavSection = (id) => {
+      if (id === "beranda") return "";
+      if (id === "filosofi-logo" || id === "nilai") return "tentang";
+      if (id === "strip-foto") return "portofolio";
+      if (
+        id === "paket" ||
+        id === "testimoni" ||
+        id === "edukasi" ||
+        id === "faq"
+      ) {
+        return id;
+      }
+      return id;
+    };
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
+            setActiveSection(mapToNavSection(entry.target.id));
           }
         });
       },
@@ -103,17 +141,18 @@ export default function Navbar() {
         {/* Right: Desktop Navigation + WhatsApp CTA */}
         <nav
           aria-label="Navigasi utama"
-          className="hidden lg:flex items-center gap-1.5"
+          className="hidden lg:flex items-center gap-1"
         >
           {NAV_ITEMS.map((item) => {
             const isActive =
               (item.id === "portofolio" && isPortfolioRoute) ||
+              (item.id === "edukasi" && isEdukasiRoute) ||
               (pathname === "/" && activeSection === item.id);
             return (
               <Link
                 key={item.id}
                 href={item.href}
-                className={`relative px-4 py-2 text-sm font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5E56E] ${
+                className={`relative whitespace-nowrap px-2.5 py-2 text-[13px] font-semibold transition-colors duration-200 xl:px-3.5 xl:text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5E56E] ${
                   isActive
                     ? "bg-white/12 text-[#E5E56E]"
                     : "text-white/85 hover:bg-white/8 hover:text-white"
@@ -134,7 +173,7 @@ export default function Navbar() {
             href={getWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="ml-3 inline-flex min-h-11 items-center gap-2 bg-[#D30B40] px-5 py-2.5 text-sm font-bold text-white transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:bg-[#b50936] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5E56E]"
+            className="ml-2 inline-flex min-h-11 shrink-0 items-center gap-2 whitespace-nowrap bg-[#D30B40] px-4 py-2.5 text-xs font-bold text-white transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:bg-[#b50936] xl:ml-3 xl:px-5 xl:text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5E56E]"
           >
             <svg
               aria-hidden="true"
@@ -212,9 +251,10 @@ export default function Navbar() {
             PT Ruang Gemilang Kreatif
           </p>
           <nav aria-label="Navigasi seluler" className="flex flex-col gap-1.5">
-            {NAV_ITEMS.map((item) => {
+            {MOBILE_NAV_ITEMS.map((item) => {
               const isActive =
                 (item.id === "portofolio" && isPortfolioRoute) ||
+                (item.id === "edukasi" && isEdukasiRoute) ||
                 (pathname === "/" && activeSection === item.id);
               return (
                 <Link

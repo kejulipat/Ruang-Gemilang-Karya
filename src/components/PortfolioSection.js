@@ -87,11 +87,13 @@ export default function PortfolioSection({ projects = [], extraPhotos = [] }) {
   );
 
   return (
-    <section
-      id="portofolio"
-      className="scroll-mt-20 bg-[#F7F7F0] py-16 text-[#231F20] sm:py-24"
-    >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <>
+      <section
+        id="portofolio"
+        data-section-label="Portofolio"
+        className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+      >
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Heading + Showcase Page CTA */}
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
@@ -201,9 +203,18 @@ export default function PortfolioSection({ projects = [], extraPhotos = [] }) {
           </div>
         )}
 
-        {/* Horizontal Multi-Photo Filmstrip */}
-        {filmstripPhotos.length > 0 && (
-          <div className="mt-12 bg-white p-5 sm:p-7">
+        </div>
+      </section>
+
+      {/* Horizontal Multi-Photo Filmstrip */}
+      {filmstripPhotos.length > 0 && (
+        <section
+          id="strip-foto"
+          data-section-label="Galeri Foto"
+          className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center border-t border-[#231F20]/10 bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+        >
+          <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="bg-white p-5 sm:p-7">
             <div className="mb-5 flex flex-col gap-4 pb-2 sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <h3 className="font-display text-2xl font-black uppercase text-[#231F20] sm:text-3xl">
@@ -267,9 +278,10 @@ export default function PortfolioSection({ projects = [], extraPhotos = [] }) {
                 </div>
               ))}
             </HorizontalScrollRail>
+            </div>
           </div>
-        )}
-      </div>
+        </section>
+      )}
 
       {/* Modal Detail Portofolio (code-split & loaded on demand) */}
       {activeProject && (
@@ -291,6 +303,6 @@ export default function PortfolioSection({ projects = [], extraPhotos = [] }) {
           onNavigate={handleNavigateLightbox}
         />
       )}
-    </section>
+    </>
   );
 }

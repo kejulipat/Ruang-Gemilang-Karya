@@ -2,7 +2,9 @@
 
 **Bersinar Bersama** — *Ruang untuk UMKM tumbuh berkembang.*
 
-Repository ini berisi website **Company Profile resmi PT Ruang Gemilang Kreatif**, dibangun menggunakan Next.js (App Router) dan Tailwind CSS dengan pendekatan *static frontend* yang ringan, responsif, dan siap dipublikasikan.
+Repository ini berisi website **Company Profile resmi PT Ruang Gemilang Kreatif**, dibangun menggunakan Next.js 16 (App Router) dan Tailwind CSS v4 dengan pendekatan antarmuka bergaya *sharp brutalist* yang ringan, responsif, dan siap dipublikasikan.
+
+- **Produksi / Live Site:** [https://ruang2k.vercel.app](https://ruang2k.vercel.app)
 
 ---
 
@@ -10,10 +12,10 @@ Repository ini berisi website **Company Profile resmi PT Ruang Gemilang Kreatif*
 
 Website ini dibuat sebagai etalase digital dan representasi resmi **PT Ruang Gemilang Kreatif** untuk:
 
-1. Memperkenalkan identitas, filosofi brand, visi, misi, nilai inti, serta struktur organisasi perusahaan kepada calon klien UMKM, mitra, dan pemangku kepentingan.
+1. Memperkenalkan identitas, filosofi brand (*"Bunga dari rumah"*), visi, misi, nilai inti, serta struktur organisasi perusahaan kepada calon klien UMKM, mitra, dan pemangku kepentingan.
 2. Menyajikan katalog layanan kreatif dan digital secara interaktif agar pelaku usaha dapat memilih solusi yang paling relevan dengan tahap perkembangan bisnisnya.
 3. Menjelaskan alur kerja kolaborasi secara transparan melalui tujuh tahapan pengerjaan yang runtut.
-4. Menampilkan portofolio karya secara jujur dan terkurasi dengan pemisahan status yang jelas antara **Proyek Nyata**, **Konsep**, dan **Simulasi**.
+4. Menampilkan portofolio karya secara jujur dan terkurasi melalui galeri beranda maupun halaman showcase khusus, dengan pemisahan status yang jelas antara **Proyek Nyata**, **Konsep**, dan **Simulasi**.
 5. Mempermudah calon klien menghubungi tim untuk konsultasi langsung melalui tautan kanal komunikasi resmi perusahaan tanpa formulir yang berbelit.
 
 ---
@@ -56,26 +58,44 @@ Website ini merangkum sembilan layanan utama yang terbagi ke dalam empat kategor
 
 ## Fitur Utama Website
 
-- **Navigasi Sticky & Responsif** dengan penanda section aktif dan menu mobile yang mudah dijangkau.
+- **Navigasi Sticky & Responsif** dengan penanda section aktif, menu mobile yang mudah dijangkau, dan akses langsung ke halaman showcase portofolio.
+- **Compact Ruler Scrollbar (`0–100`)** di sisi layar dengan fitur *auto-hide* saat idle sebagai indikator progres membaca halaman.
 - **Katalog Layanan Interaktif** dilengkapi filter kategori dan tombol konsultasi langsung per layanan.
-- **Timeline Alur Kerja 7 Tahap** yang interaktif di desktop maupun perangkat mobile.
-- **Galeri Portofolio Terkurasi** dengan filter kategori, label status (*Proyek Nyata*, *Konsep*, *Simulasi*), dan modal detail proyek yang dimuat secara dinamis (*code-split*).
-- **Struktur Organisasi Inti** yang menampilkan peran strategis dan manajerial perusahaan.
-- **Optimisasi SEO & Open Graph** mencakup metadata, favicon, dan thumbnail preview `1200x630`.
+- **Timeline Alur Kerja 7 Tahap** yang interaktif di desktop maupun mobile dengan *progress bar* bergaya *sharp brutalist*.
+- **Galeri & Showcase Portofolio Terkurasi:**
+  - Memisahkan status proyek secara transparan: **Proyek Nyata** (*Fresh Bite*, *Damar Catering*), **Konsep** (*Kalola*), dan **Simulasi** (*Layanan Digital & Edukasi*).
+  - **Galeri Scroll Horizontal** di beranda dan halaman showcase khusus (`/portofolio` & `/portofolio/[id]`).
+  - Pilihan rasio auto-crop seragam (`4:3`, `1:1`, `16:10`), filter kategori, modal detail studi kasus, serta **PhotoLightbox** untuk melihat foto secara penuh tanpa terpotong.
+  - Pemindaian foto lokal otomatis dari folder `public/portfolio/` oleh server Next.js (`src/lib/portfolioPhotos.js`).
+- **Struktur Organisasi Inti** yang menampilkan lima peran strategis dan manajerial perusahaan.
+- **Optimisasi SEO & Open Graph** mencakup metadata, ikon/favicon, dan thumbnail preview `1200x630`.
 
 ---
 
-## Teknologi & Struktur Singkat
+## Halaman & Route
+
+| Route | Deskripsi |
+| :--- | :--- |
+| `/` | Halaman utama (Hero, Tentang & Filosofi Logo, Layanan, Alur Kerja, Galeri Portofolio, Struktur Tim, Kontak). |
+| `/portofolio` | Halaman showcase portofolio lengkap dengan filter kategori, kontrol rasio crop, dan tab *Semua Foto*. |
+| `/portofolio/[id]` | Halaman galeri dan studi kasus detail per proyek (di-render statis melalui `generateStaticParams`). |
+
+---
+
+## Teknologi & Struktur Proyek
 
 - **Framework:** Next.js 16 (App Router, Turbopack, React Compiler)
-- **UI & Styling:** React 19 & Tailwind CSS v4
+- **UI & Styling:** React 19, Tailwind CSS v4, tipografi (`Plus Jakarta Sans`, `Barlow Condensed`, `JetBrains Mono`)
 - **Struktur Folder Utama:**
-  - `src/app/` — Entry layout, metadata SEO/OG, styling global, dan halaman utama statis.
-  - `src/components/` — Komponen modular per section dan elemen UI interaktif.
-  - `src/data/` — Pemisahan konten statis (profil perusahaan, layanan, alur kerja, portofolio, struktur tim, dan konfigurasi tautan kontak terpusat).
-  - `public/` — Aset logo resmi, favicon, dan gambar preview Open Graph.
+  - `src/app/` — Layout utama (`RulerScrollbar`, metadata SEO/OG), styling global, beranda (`/`), serta route showcase `/portofolio` dan `/portofolio/[id]` (beserta `loading.js` dan `error.js`).
+  - `src/components/` — Komponen modular per section, *horizontal scroll rail*, *photo lightbox*, modal detail portofolio, dan *ruler scrollbar*.
+  - `src/data/` — Pemisahan data konten statis (`company.js`, `services.js`, `workflow.js`, `portfolio.js`, `team.js`, dan `contact.js`).
+  - `src/lib/` — Utilitas server, termasuk `portfolioPhotos.js` untuk membaca folder aset portofolio lokal secara otomatis.
+  - `public/` — Aset logo resmi (`logo/`, `logos/`), gambar preview Open Graph (`og-image.png`), dan koleksi foto portofolio (`portfolio/`).
 
 > **Catatan Konfigurasi Kontak:** Informasi tautan kontak dan media sosial dikelola secara terpusat di `src/data/contact.js` dan tidak dicantumkan di dalam dokumentasi ini.
+>
+> **Menambah Foto Portofolio:** Panduan penamaan dan penempatan aset foto lokal per proyek tersedia di [public/portfolio/README.md](public/portfolio/README.md).
 
 ---
 
@@ -86,7 +106,7 @@ npm install
 npm run dev
 ```
 
-Buka `http://localhost:3000` di browser untuk melihat tampilan pengembangan, atau jalankan build produksi:
+Buka `http://localhost:3000` di browser untuk melihat tampilan pengembangan, atau jalankan lint dan build produksi:
 
 ```bash
 npm run lint

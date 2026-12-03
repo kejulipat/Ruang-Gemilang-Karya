@@ -11,8 +11,8 @@
 
   --background: #FFFFFF;
   --foreground: #231F20;
-  --font-display: "Lineal", "Barlow Condensed", "Oswald", "Bahnschrift Condensed", "Bahnschrift", "Arial Narrow", Impact, sans-serif;
-  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Lineal", var(--font-barlow-condensed), "Barlow Condensed", "Oswald", "Bahnschrift Condensed", "Bahnschrift", "Arial Narrow", Impact, sans-serif;
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
@@ -54,6 +54,11 @@ body {
 }
 
 @media (min-width: 768px) {
+  html {
+    scroll-snap-type: y proximity;
+    scroll-padding-top: 4.5rem;
+  }
+
   html,
   body {
     scrollbar-width: none;
@@ -66,6 +71,11 @@ body {
     width: 0;
     height: 0;
   }
+}
+
+html.ruler-dragging {
+  scroll-snap-type: none !important;
+  scroll-behavior: auto !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

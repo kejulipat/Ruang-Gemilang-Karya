@@ -67,14 +67,15 @@ export default function WorkflowSection() {
   return (
     <section
       id="alur-kerja"
-      className="relative scroll-mt-20 overflow-hidden bg-[#231F20] py-16 text-white sm:py-24"
+      data-section-label="Alur Kerja"
+      className="relative flex min-h-[calc(100svh-4.5rem)] flex-col justify-center overflow-hidden bg-[#231F20] py-12 text-white scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
     >
       <HouseFlowerWatermark
         className="pointer-events-none absolute -left-20 bottom-0 h-80 w-80 text-[#E5E56E]"
         opacity={0.04}
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">

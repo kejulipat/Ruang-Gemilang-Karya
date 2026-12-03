@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title-07 desc-07">
+  <title id="title-07">Simulasi Artefak 07: Desain Landing Page Website</title>
+  <desc id="desc-07">Simulasi struktur landing page bisnis responsif desktop dan mobile untuk UMKM.</desc>
+  <rect width="1200" height="900" fill="#F7F7F0"/>
+  <g stroke="#231F20" stroke-opacity="0.08" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="900"/>
+    <line x1="1140" y1="0" x2="1140" y2="900"/>
+  </g>
+
+  <!-- Top Bar -->
+  <rect x="0" y="0" width="1200" height="120" fill="#231F20"/>
+  <rect x="60" y="28" width="230" height="34" fill="#D30B40" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="175" y="50" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1.5">SIMULASI ARTEFAK 07/07</text>
+  <rect x="304" y="28" width="220" height="34" fill="#E5E56E"/>
+  <text x="414" y="50" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#231F20" letter-spacing="1">PEMBUATAN WEBSITE</text>
+  <text x="60" y="98" font-family="'Barlow Condensed','Arial Narrow','Impact',sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="1">DESAIN LANDING PAGE WEBSITE RESPONSIF</text>
+  <text x="1140" y="50" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" font-weight="700" fill="#E5E56E">PT RUANG GEMILANG KREATIF</text>
+  <text x="1140" y="96" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" fill="#F7F7F0" opacity="0.8">NON-KLIEN · STANDAR DELIVERABLE</text>
+
+  <!-- Desktop Browser Window (Left) -->
+  <rect x="68" y="164" width="760" height="620" fill="#231F20"/>
+  <rect x="60" y="156" width="760" height="620" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+  <rect x="60" y="156" width="760" height="40" fill="#231F20"/>
+  <rect x="80" y="169" width="12" height="12" fill="#D30B40"/>
+  <rect x="100" y="169" width="12" height="12" fill="#E5E56E"/>
+  <rect x="120" y="169" width="12" height="12" fill="#66CC69"/>
+  <rect x="154" y="165" width="400" height="22" fill="#F7F7F0"/>
+  <text x="168" y="180" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" fill="#231F20">https://umkm-klien.co.id</text>
+
+  <!-- Website Navbar -->
+  <rect x="60" y="196" width="760" height="52" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <rect x="84" y="210" width="26" height="24" fill="#231F20"/>
+  <text x="120" y="228" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="22" font-weight="800" fill="#231F20">KARYA PANGAN</text>
+  <text x="410" y="227" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#231F20">Tentang   ·   Produk   ·   Keunggulan</text>
+  <rect x="668" y="206" width="130" height="32" fill="#66CC69" stroke="#231F20" stroke-width="2"/>
+  <text x="733" y="227" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="11" font-weight="800" fill="#231F20">PESAN SEKARANG</text>
+
+  <!-- Hero Section -->
+  <rect x="60" y="248" width="760" height="240" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="84" y="272" width="160" height="24" fill="#E5E56E" stroke="#231F20" stroke-width="1.5"/>
+  <text x="164" y="288" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="10" font-weight="700" fill="#231F20">PRODUK LOKAL SEMARANG</text>
+  <text x="84" y="340" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="40" font-weight="800" fill="#231F20">SAJIAN SEGAR SIAP KIRIM</text>
+  <text x="84" y="378" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="40" font-weight="800" fill="#D30B40">UNTUK ACARA &amp; HARIAN</text>
+  <text x="84" y="408" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" fill="#231F20" opacity="0.8">Diproduksi setiap pagi tanpa pengawet, tersedia satuan dan paket rapat.</text>
+  <rect x="84" y="428" width="150" height="38" fill="#231F20"/>
+  <text x="159" y="452" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">LIHAT KATALOG</text>
+  <rect x="246" y="428" width="164" height="38" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <text x="328" y="452" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="800" fill="#231F20">CHAT WHATSAPP</text>
+
+  <!-- Hero Visual Block -->
+  <rect x="528" y="274" width="270" height="190" fill="#245B8F" stroke="#231F20" stroke-width="2"/>
+  <rect x="556" y="298" width="214" height="114" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <text x="663" y="362" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="28" font-weight="800" fill="#231F20">HERO VISUAL</text>
+  <rect x="556" y="422" width="214" height="24" fill="#E5E56E"/>
+  <text x="663" y="438" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="10" font-weight="700" fill="#231F20">RATING 4.9 · HALAL · FRESH</text>
+
+  <!-- Section: 3 Value Blocks -->
+  <text x="84" y="520" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" font-weight="700" fill="#245B8F">BLOK KEUNGGULAN &amp; PRODUK</text>
+  <rect x="84" y="534" width="224" height="136" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <rect x="84" y="534" width="224" height="28" fill="#E5E56E" stroke="#231F20" stroke-width="1.5"/>
+  <text x="98" y="553" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">01 · BAHAN PILIHAN</text>
+  <text x="98" y="592" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#231F20">Kualitas Terjaga</text>
+  <text x="98" y="616" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.75">Kemasan higienis &amp; rapi</text>
+  <text x="98" y="648" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#D30B40">MULAI RP15.000</text>
+
+  <rect x="328" y="534" width="224" height="136" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <rect x="328" y="534" width="224" height="28" fill="#66CC69" stroke="#231F20" stroke-width="1.5"/>
+  <text x="342" y="553" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">02 · PRE-ORDER CEPAT</text>
+  <text x="342" y="592" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#231F20">Pesanan Acara</text>
+  <text x="342" y="616" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.75">Kapasitas hingga 200 box</text>
+  <text x="342" y="648" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#245B8F">DISKON BUNDLE</text>
+
+  <rect x="572" y="534" width="226" height="136" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <rect x="572" y="534" width="226" height="28" fill="#231F20"/>
+  <text x="586" y="553" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#FFFFFF">03 · KIRIM TEPAT WAKTU</text>
+  <text x="586" y="592" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#231F20">Kurir &amp; Pickup</text>
+  <text x="586" y="616" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.75">Area kota &amp; kampus</text>
+  <text x="586" y="648" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">RESPON &lt; 10 MENIT</text>
+
+  <!-- Website Contact CTA Strip -->
+  <rect x="84" y="692" width="714" height="62" fill="#231F20"/>
+  <text x="108" y="728" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Butuh penawaran katering atau paket reseller?</text>
+  <rect x="598" y="704" width="180" height="38" fill="#66CC69"/>
+  <text x="688" y="728" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="800" fill="#231F20">HUBUNGI WHATSAPP</text>
+
+  <!-- Mobile Responsive Preview (Right) -->
+  <rect x="862" y="164" width="286" height="620" fill="#231F20"/>
+  <rect x="854" y="156" width="286" height="620" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+  <rect x="854" y="156" width="286" height="40" fill="#245B8F"/>
+  <text x="997" y="181" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="12" font-weight="700" fill="#FFFFFF">TAMPILAN MOBILE</text>
+
+  <rect x="874" y="216" width="246" height="194" fill="#F7F7F0" stroke="#231F20" stroke-width="2"/>
+  <rect x="890" y="232" width="110" height="22" fill="#E5E56E"/>
+  <text x="945" y="247" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="10" font-weight="700" fill="#231F20">UMKM LOKAL</text>
+  <text x="890" y="288" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="28" font-weight="800" fill="#231F20">SAJIAN SEGAR</text>
+  <text x="890" y="316" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="28" font-weight="800" fill="#D30B40">SIAP KIRIM</text>
+  <rect x="890" y="340" width="214" height="44" fill="#231F20"/>
+  <text x="997" y="367" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">PESAN VIA WHATSAPP</text>
+
+  <rect x="874" y="428" width="246" height="100" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <text x="890" y="456" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#245B8F">01 · KATALOG RINGKAS</text>
+  <text x="890" y="482" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" font-weight="800" fill="#231F20">Semua menu tersusun vertikal</text>
+  <text x="890" y="504" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.75">Mudah digulir dengan satu tangan</text>
+
+  <rect x="874" y="544" width="246" height="100" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+  <text x="890" y="572" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#D30B40">02 · PERFORMA RINGAN</text>
+  <text x="890" y="598" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="13" font-weight="800" fill="#231F20">Akses cepat di jaringan seluler</text>
+  <text x="890" y="620" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="12" fill="#231F20" opacity="0.75">SEO dasar &amp; meta WhatsApp rapi</text>
+
+  <rect x="874" y="662" width="246" height="86" fill="#66CC69" stroke="#231F20" stroke-width="2"/>
+  <text x="997" y="698" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="24" font-weight="800" fill="#231F20">KONTAK CEPAT 1 KLIK</text>
+  <text x="997" y="724" text-anchor="middle" font-family="'JetBrains Mono','Consolas',monospace" font-size="11" font-weight="700" fill="#231F20">TOMBOL AKSES KONVERSI LANGSUNG</text>
+
+  <!-- Bottom Bar -->
+  <rect x="0" y="820" width="1200" height="80" fill="#231F20"/>
+  <text x="60" y="866" font-family="'JetBrains Mono','Consolas',monospace" font-size="14" font-weight="700" fill="#E5E56E">STRUKTUR WEBSITE:</text>
+  <text x="236" y="866" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Hero Bernarasi Jelas  ·  Blok Keunggulan &amp; Produk  ·  Akses Kontak Cepat Responsif</text>
+  <text x="1140" y="866" text-anchor="end" font-family="'JetBrains Mono','Consolas',monospace" font-size="13" fill="#66CC69">SIMULASI KAPABILITAS</text>
+</svg>
