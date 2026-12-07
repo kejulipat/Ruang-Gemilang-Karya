@@ -91,7 +91,7 @@ export default function PortfolioSection({ projects = [], extraPhotos = [] }) {
       <section
         id="portofolio"
         data-section-label="Portofolio"
-        className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+        className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)]"
       >
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Heading + Showcase Page CTA */}
@@ -211,7 +211,7 @@ export default function PortfolioSection({ projects = [], extraPhotos = [] }) {
         <section
           id="strip-foto"
           data-section-label="Galeri Foto"
-          className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center border-t border-[#231F20]/10 bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+          className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center border-t border-[#231F20]/10 bg-[#F7F7F0] py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)]"
         >
           <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="bg-white p-5 sm:p-7">

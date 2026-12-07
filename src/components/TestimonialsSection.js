@@ -11,7 +11,7 @@ export default function TestimonialsSection() {
     <section
       id="testimoni"
       data-section-label="Testimoni"
-      className="relative flex min-h-[calc(100svh-4.5rem)] flex-col justify-center overflow-hidden bg-[#231F20] py-12 text-white scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+      className="relative flex min-h-[calc(100svh-4.5rem)] flex-col justify-center overflow-hidden bg-[#231F20] py-12 text-white scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)]"
     >
       {/* Decorative geometric house-flower backdrop */}
       <HouseFlowerWatermark

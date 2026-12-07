@@ -7,7 +7,7 @@ export default function HeroSection() {
     <section
       id="beranda"
       data-section-label="Beranda"
-      className="relative flex min-h-[calc(100svh-4.5rem)] flex-col justify-center overflow-hidden bg-[#231F20] text-white scroll-mt-18 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+      className="relative flex min-h-[calc(100svh-4.5rem)] flex-col justify-center overflow-hidden bg-[#231F20] text-white scroll-mt-18 md:min-h-[calc(100dvh-4.5rem)]"
     >
       {/* Geometric house-flower watermark backdrop */}
       <HouseFlowerWatermark

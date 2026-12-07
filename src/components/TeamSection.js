@@ -5,7 +5,7 @@ export default function TeamSection() {
     <section
       id="tim"
       data-section-label="Tim"
-      className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center bg-white py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)] md:snap-start"
+      className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center bg-white py-12 text-[#231F20] scroll-mt-18 sm:py-16 md:min-h-[calc(100dvh-4.5rem)]"
     >
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}

@@ -25,7 +25,7 @@ export default function Footer() {
     <footer
       id="footer"
       data-section-label="Footer"
-      className="relative overflow-hidden bg-[#231F20] text-white md:snap-end"
+      className="relative overflow-hidden bg-[#231F20] text-white"
     >
       <HouseFlowerWatermark
         className="pointer-events-none absolute -bottom-24 -right-16 h-80 w-80 text-[#E5E56E]"

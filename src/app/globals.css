@@ -54,11 +54,6 @@ body {
 }
 
 @media (min-width: 768px) {
-  html {
-    scroll-snap-type: y proximity;
-    scroll-padding-top: 4.5rem;
-  }
-
   html,
   body {
     scrollbar-width: none;
@@ -74,7 +69,6 @@ body {
 }
 
 html.ruler-dragging {
-  scroll-snap-type: none !important;
   scroll-behavior: auto !important;
 }
 
